@@ -3972,7 +3972,7 @@
     "@lumino/signaling" "^2.1.5"
     "@lumino/widgets" "^2.8.0"
 
-"@jupyterlab/apputils@^4.7.4", "@jupyterlab/apputils@^4.7.6":
+"@jupyterlab/apputils@^4.7.6":
   version "4.7.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/apputils/-/apputils-4.7.6.tgz#1f49953960b1e871b33a42997d49f388a62c50b7"
   integrity sha512-HGSxRV/ytDR9zPofR7bENKkWyqxV/w48xN2ctc1c7HKorkVvPSPv4XE8E1fT6R8vVV0YAqgrdi4MRiAi6cJGxQ==
@@ -4011,7 +4011,7 @@
     "@lumino/disposable" "^2.1.5"
     "@lumino/signaling" "^2.1.5"
 
-"@jupyterlab/cells@^4.6.4":
+"@jupyterlab/cells@^4.6.6":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/cells/-/cells-4.6.6.tgz#d54c9d0230c25f110b5bcd3b4a30dfa877c2937c"
   integrity sha512-sxkS6qRY48vXZeht/ywBwwU9PwC4y7IufDyKGEbSBpwOwl5NXIuzVILJneK6sr755MQXvTyf3axAEqTzmXLO2w==
@@ -4045,7 +4045,7 @@
     "@lumino/widgets" "^2.8.0"
     react "^18.2.0"
 
-"@jupyterlab/codeeditor@^4.6.4", "@jupyterlab/codeeditor@^4.6.6":
+"@jupyterlab/codeeditor@^4.6.6":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/codeeditor/-/codeeditor-4.6.6.tgz#653dc1b8ed333ce18562ac5e7f6f15afda9207a0"
   integrity sha512-dco3PsM3Kb/PqwJk6+Ha47kbgYXh6eclu8VWqrHBvbUrnZvmzED/lOyse09HjepCLQRNanfO4RdxnKo4SB2dtA==
@@ -4067,7 +4067,7 @@
     "@lumino/widgets" "^2.8.0"
     react "^18.2.0"
 
-"@jupyterlab/codemirror@^4.6.4", "@jupyterlab/codemirror@^4.6.6":
+"@jupyterlab/codemirror@^4.6.6":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/codemirror/-/codemirror-4.6.6.tgz#1e1028ebdb7f29d2eafdc19d3a54e94238013ca8"
   integrity sha512-XXhlntMKtqwnLjZyZiC2pM9+pys71wr/b4pO4/B3ymOBVJCh+66VNGfBf25vF953bsdLk4ot5vylHw4a40Ccrw==
@@ -4107,7 +4107,7 @@
     "@lumino/signaling" "^2.1.5"
     yjs "^13.5.40"
 
-"@jupyterlab/coreutils@^6.6.4", "@jupyterlab/coreutils@^6.6.6":
+"@jupyterlab/coreutils@^6.6.6":
   version "6.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/coreutils/-/coreutils-6.6.6.tgz#cb013bd2ccfa14c180a7cbc0086f363ac33672e5"
   integrity sha512-spJGbZpXBYYlFeuB08Ym6AIJwPPFDW+rugRURiHtsyGUMOiHE6MyIfYyQbpE6vbqsPChBLw1zQ7PZ9R0mBC9mg==
@@ -4143,7 +4143,7 @@
     "@lumino/widgets" "^2.8.0"
     react "^18.2.0"
 
-"@jupyterlab/docregistry@^4.6.4", "@jupyterlab/docregistry@^4.6.6":
+"@jupyterlab/docregistry@^4.6.6":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/docregistry/-/docregistry-4.6.6.tgz#8154a18add5d287fc67a7a6ae1dcda89dfb2ecbc"
   integrity sha512-DF5a1tqBD4zy1vu2d7cEjCt07JzSvdQ/d+FrQBISnuLLlnf6cmkEUD1CedNVfxf8rT7aITQ1ZPF8aKZza7aQ7Q==
@@ -4167,7 +4167,7 @@
     "@lumino/widgets" "^2.8.0"
     react "^18.2.0"
 
-"@jupyterlab/documentsearch@^4.6.4", "@jupyterlab/documentsearch@^4.6.6":
+"@jupyterlab/documentsearch@^4.6.6":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/documentsearch/-/documentsearch-4.6.6.tgz#240a16aafa9980d8f351c1d17747d4eaabc5de76"
   integrity sha512-PLuKciqvU/BcPySyZxoMWSdXsQ7b7G8Fop72FD1wlEsG+5c+9pQXlJxXQ/ObRMJojQXC3Ze/G8oIKo05muUW7A==
@@ -4210,7 +4210,7 @@
     "@lumino/widgets" "^2.8.0"
     react "^18.2.0"
 
-"@jupyterlab/lsp@^4.6.4":
+"@jupyterlab/lsp@^4.6.6":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/lsp/-/lsp-4.6.6.tgz#477c670f886728d49c7462d67dace4839070866e"
   integrity sha512-1D/lxehcboGTTZ6dhXAGqbw04aaSdJ4fZx8QgL6OUpSMc3CEHUFw4E4U7mF/+Bvf1W1/1+5uozA45JXhHDd/dg==
@@ -4231,7 +4231,7 @@
     vscode-languageserver-protocol "^3.17.0"
     vscode-ws-jsonrpc "~1.0.2"
 
-"@jupyterlab/markedparser-extension@^4.6.4":
+"@jupyterlab/markedparser-extension@^4.6.6":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/markedparser-extension/-/markedparser-extension-4.6.6.tgz#8e3145b58603a6e2bc7eebd4c90ddce7c2c21dd2"
   integrity sha512-TWDr0+beRl3LLyLK07tg2Y343OEDwU6u0CHnIkG4gxu7Jb9y9lGrllsZuOn6NYk2TE1gck1wq/IPBT/g0rUfYQ==
@@ -4259,44 +4259,37 @@
     "@mermaid-js/layout-elk" "^0.2.1"
     mermaid "^11.15.0"
 
-"@jupyterlab/nbformat@^3.0.0 || ^4.0.0-alpha.21 || ^4.0.0":
-  version "4.6.1"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/nbformat/-/nbformat-4.6.1.tgz#e97de65c3776f41df7533d772c10bae5fd673023"
-  integrity sha512-+dB/edJjn7JDFiyN4nGw+quxBwUFGktgbR8udQeJweDne5mPMArpwCez/HBFkIW/816UX6+gSji01wTP4y10Lw==
-  dependencies:
-    "@lumino/coreutils" "^2.2.2"
-
-"@jupyterlab/nbformat@^4.6.4", "@jupyterlab/nbformat@^4.6.6":
+"@jupyterlab/nbformat@^3.0.0 || ^4.0.0-alpha.21 || ^4.0.0", "@jupyterlab/nbformat@^4.6.6":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/nbformat/-/nbformat-4.6.6.tgz#620a64cd7d2f36d30480dd76ca476863e76a47b0"
   integrity sha512-S8XID2kQi01gIEz1gD+wixPmv0mPmOQeTVlKmye/Esyj8oa2wUCTFORAQLvM3YaBjqbPNVlpAR6svAXqLjL3zg==
   dependencies:
     "@lumino/coreutils" "^2.2.2"
 
-"@jupyterlab/notebook@4.6.4":
-  version "4.6.4"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/notebook/-/notebook-4.6.4.tgz#c1d8202ec2bfe41f1fe2a1a3c6b06ed01af92f79"
-  integrity sha512-syVS0mYXqsOVJwarWDGEJzEPE+hNmPG/FgGcmJrmv7PjecaNTs6NfV9PLxW6n4mmBG84K6C4nxpBnfFVRT0OLw==
+"@jupyterlab/notebook@4.6.6":
+  version "4.6.6"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/notebook/-/notebook-4.6.6.tgz#cc9b3ff0dde1e1804ea34d6a11b6c89e28e29864"
+  integrity sha512-EOeNOh5U3KTvANNMaSiZxtsBsiCT30lU11sRE/5hWAXk6zTZ4/pqc4nTMhpwUUvwyuwaBhojqu26Fd3TW0Uxtg==
   dependencies:
     "@jupyter/ydoc" "^4.0.0"
-    "@jupyterlab/apputils" "^4.7.4"
-    "@jupyterlab/cells" "^4.6.4"
-    "@jupyterlab/codeeditor" "^4.6.4"
-    "@jupyterlab/codemirror" "^4.6.4"
-    "@jupyterlab/coreutils" "^6.6.4"
-    "@jupyterlab/docregistry" "^4.6.4"
-    "@jupyterlab/documentsearch" "^4.6.4"
-    "@jupyterlab/lsp" "^4.6.4"
-    "@jupyterlab/markedparser-extension" "^4.6.4"
-    "@jupyterlab/nbformat" "^4.6.4"
-    "@jupyterlab/observables" "^5.6.4"
-    "@jupyterlab/rendermime" "^4.6.4"
-    "@jupyterlab/services" "^7.6.4"
-    "@jupyterlab/settingregistry" "^4.6.4"
-    "@jupyterlab/statusbar" "^4.6.4"
-    "@jupyterlab/toc" "^6.6.4"
-    "@jupyterlab/translation" "^4.6.4"
-    "@jupyterlab/ui-components" "^4.6.4"
+    "@jupyterlab/apputils" "^4.7.6"
+    "@jupyterlab/cells" "^4.6.6"
+    "@jupyterlab/codeeditor" "^4.6.6"
+    "@jupyterlab/codemirror" "^4.6.6"
+    "@jupyterlab/coreutils" "^6.6.6"
+    "@jupyterlab/docregistry" "^4.6.6"
+    "@jupyterlab/documentsearch" "^4.6.6"
+    "@jupyterlab/lsp" "^4.6.6"
+    "@jupyterlab/markedparser-extension" "^4.6.6"
+    "@jupyterlab/nbformat" "^4.6.6"
+    "@jupyterlab/observables" "^5.6.6"
+    "@jupyterlab/rendermime" "^4.6.6"
+    "@jupyterlab/services" "^7.6.6"
+    "@jupyterlab/settingregistry" "^4.6.6"
+    "@jupyterlab/statusbar" "^4.6.6"
+    "@jupyterlab/toc" "^6.6.6"
+    "@jupyterlab/translation" "^4.6.6"
+    "@jupyterlab/ui-components" "^4.6.6"
     "@lumino/algorithm" "^2.0.4"
     "@lumino/commands" "^2.3.3"
     "@lumino/coreutils" "^2.2.2"
@@ -4311,7 +4304,7 @@
     "@lumino/widgets" "^2.8.0"
     react "^18.2.0"
 
-"@jupyterlab/observables@^5.6.4", "@jupyterlab/observables@^5.6.6":
+"@jupyterlab/observables@^5.6.6":
   version "5.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/observables/-/observables-5.6.6.tgz#b1a62709a6d361a47f9faee24bb5acbffae57092"
   integrity sha512-rPg4smow4BesdhiDTE5fm27deFeS3vSw+A1C1dyXgJCASzL7J+M+jFIOQGZEqkkxWCqRJG08j9WFo5RYRFuDhA==
@@ -4350,7 +4343,7 @@
     "@lumino/coreutils" "^1.11.0 || ^2.2.2"
     "@lumino/widgets" "^1.37.2 || ^2.8.0"
 
-"@jupyterlab/rendermime@^4.6.4", "@jupyterlab/rendermime@^4.6.6":
+"@jupyterlab/rendermime@^4.6.6":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/rendermime/-/rendermime-4.6.6.tgz#f161ba90cf3f867da2c80ed61458caf6e3e0ead8"
   integrity sha512-TnHRoG5rdCJf2q0z8PQnt2KMmD4QdiPZEilae7aa48Xc44K0NovHkqmi2Rwjf/PD2+1Zfvjd5coIaEpi6fXasQ==
@@ -4368,7 +4361,7 @@
     "@lumino/widgets" "^2.8.0"
     lodash.escape "^4.0.1"
 
-"@jupyterlab/services@^7.6.4", "@jupyterlab/services@^7.6.6":
+"@jupyterlab/services@^7.6.6":
   version "7.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/services/-/services-7.6.6.tgz#dcaf16dfb794d422b82af82a2639be1c3d560323"
   integrity sha512-EhjaH69qdWA7HfyM84kIjvE1o0vy1xELMfchGQ+NMgEWhzs4vVgkyazLVCrUM5XCy0cNJ/UcvwUGp/vlco/61Q==
@@ -4385,7 +4378,7 @@
     "@lumino/signaling" "^2.1.5"
     ws "^8.11.0"
 
-"@jupyterlab/settingregistry@^4.6.4", "@jupyterlab/settingregistry@^4.6.6":
+"@jupyterlab/settingregistry@^4.6.6":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/settingregistry/-/settingregistry-4.6.6.tgz#7050cf3c42dc5d388923d7db21c21f4229d38d52"
   integrity sha512-Kf00zjUFX3nZHD3PAdEqkT3heNgbTkVj4iV1ReF9bgr6F2B2fHA9+4qCq2ACEyk5nKut0e6UtcI+d8CNiuQTRQ==
@@ -4411,7 +4404,7 @@
     "@lumino/properties" "^2.0.4"
     "@lumino/signaling" "^2.1.5"
 
-"@jupyterlab/statusbar@^4.6.4", "@jupyterlab/statusbar@^4.6.6":
+"@jupyterlab/statusbar@^4.6.6":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/statusbar/-/statusbar-4.6.6.tgz#6a0352822b022cb486b3a67b3124ce562e0efa93"
   integrity sha512-39clDg6F/nhwunYu2xuR0TydXagj85snh+i6hq8PlHYtoWR1Lwb7DzkG9S20urJNCiMw0Idfq8eJEXkkhCnBgQ==
@@ -4425,7 +4418,7 @@
     "@lumino/widgets" "^2.8.0"
     react "^18.2.0"
 
-"@jupyterlab/toc@^6.6.4", "@jupyterlab/toc@^6.6.6":
+"@jupyterlab/toc@^6.6.6":
   version "6.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/toc/-/toc-6.6.6.tgz#097710ef11dd2c53d76520c76121bffb94e2c1a7"
   integrity sha512-ba6+8k91Y1jkPScaOQRrpITDMVfurCcsAdkruT8LKFOGbnav/6tZnVoLcxCvWMds/OWSN3z5917RP8uayAJ3Hw==
@@ -4446,7 +4439,7 @@
     "@lumino/widgets" "^2.8.0"
     react "^18.2.0"
 
-"@jupyterlab/translation@^4.6.4", "@jupyterlab/translation@^4.6.6":
+"@jupyterlab/translation@^4.6.6":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/translation/-/translation-4.6.6.tgz#336057cdcfa0158a80cc2cab01098f2a6332e746"
   integrity sha512-FNg+8fEypvxAfUgoVH13gTyijS+tGMX9VdFplXNdY17gg2dyHUVkGOnULbEH0ENQ1rE8nhXT0KoI+CXWcyzKwg==
@@ -4457,7 +4450,7 @@
     "@jupyterlab/statedb" "^4.6.6"
     "@lumino/coreutils" "^2.2.2"
 
-"@jupyterlab/ui-components@^4.6.4", "@jupyterlab/ui-components@^4.6.6":
+"@jupyterlab/ui-components@^4.6.6":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/ui-components/-/ui-components-4.6.6.tgz#2a70d25cb117b3026b71f47aeea205df1148fa1f"
   integrity sha512-io1DSqTrTFzn+ORrtX/zx37oQbAjtvP+1uiSfECrqca/JIhJumVfpn94ZN0ZtoNTgsaZI4g+9NwANbZ+ioaRHQ==
