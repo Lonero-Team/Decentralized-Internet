@@ -1,12 +1,12 @@
-Sphinx==9.1.0
+Sphinx==9.2.0
 recommonmark==0.7.1
 sphinx-rtd-theme==3.1.0
 sphinxcontrib-napoleon==0.7
-sphinxcontrib-httpdomain==2.0.0
+sphinxcontrib-httpdomain==2.2.1
 pyyaml==6.0.3
 aafigure==0.6
-packaging==26.2
-pygments==2.20.0 # not directly required, pinned by Snyk to avoid a vulnerability
+packaging==26.3
+pygments==2.21.0 # not directly required, pinned by Snyk to avoid a vulnerability
 certifi>=2023.7.22 # not directly required, pinned by Snyk to avoid a vulnerability
 setuptools>=78.1.1 # not directly required, pinned by Snyk to avoid a vulnerability
 requests>=2.33.0 # not directly required, pinned by Snyk to avoid a vulnerability

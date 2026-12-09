@@ -23,7 +23,7 @@
     "chokidar": "^5.0.0",
     "coffeescript": "^2.5.1",
     "config-chain": "^1.1.12",
-    "glob": "^13.0.0",
+    "glob": "^14.0.6",
     "lodash": "^4.17.21",
     "optimist": "0.6",
     "socket.io": "^4.0.0",
@@ -76,7 +76,7 @@
     "snyk": "^1.1064.0"
   },
   "devDependencies": {
-    "grunt": "1.6.2",
+    "grunt": "1.6.3",
     "grunt-git-authors": "3.2.0",
     "grunt-retire": "1.0.9"
   },

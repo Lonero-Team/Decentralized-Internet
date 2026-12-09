@@ -32,13 +32,13 @@
   "devDependencies": {
     "@svgr/rollup": "8.1.0",
     "babel-core": "6.26.3",
-    "@babel/eslint-parser": "7.29.7",
+    "@babel/eslint-parser": "7.29.9",
     "babel-plugin-external-helpers": "6.22.0",
     "babel-preset-env": "1.7.0",
     "babel-preset-react": "6.24.1",
     "babel-preset-stage-0": "6.24.1",
     "cross-env": "10.1.0",
-    "eslint": "10.4.0",
+    "eslint": "10.13.0",
     "eslint-config-standard": "17.1.0",
     "eslint-config-standard-react": "13.0.0",
     "eslint-plugin-import": "2.32.0",
@@ -48,10 +48,10 @@
     "eslint-plugin-standard": "5.0.0",
     "gh-pages": "6.3.0",
     "react-scripts": "5.0.1",
-    "rollup": "4.60.4",
+    "rollup": "4.65.1",
     "@rollup/plugin-babel": "6.1.0",
     "rollup-plugin-commonjs": "10.1.0",
-    "rollup-plugin-json": "4.0.0",
+    "@rollup/plugin-json": "4.1.0",
     "@rollup/plugin-node-resolve": "16.0.3",
     "rollup-plugin-peer-deps-external": "2.2.4",
     "rollup-plugin-postcss": "4.0.2",
@@ -61,7 +61,7 @@
     "dist"
   ],
   "dependencies": {
-    "axios": "^1.15.2",
+    "axios": "^1.20.0",
     "react-feather": "^2.0.0",
     "underscore": "^1.12.1"
   }
