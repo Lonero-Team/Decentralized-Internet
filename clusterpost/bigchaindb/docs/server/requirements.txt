@@ -3,7 +3,7 @@ recommonmark==0.7.1
 sphinx-rtd-theme==3.1.0
 sphinxcontrib-napoleon==0.7
 sphinxcontrib-httpdomain==2.2.1
-pyyaml==6.0.3
+pyyaml==6.0.4
 aafigure==0.6
 packaging==26.3
 pygments==2.21.0 # not directly required, pinned by Snyk to avoid a vulnerability
