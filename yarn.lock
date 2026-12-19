@@ -3355,20 +3355,19 @@
   resolved "https://registry.yarnpkg.com/@glimmer/env/-/env-0.1.7.tgz#fd2d2b55a9029c6b37a6c935e8c8871ae70dfa07"
   integrity sha1-/S0rVakCnGs3psk16MiHGucN+gc=
 
-"@glimmer/interfaces@0.94.6":
-  version "0.94.6"
-  resolved "https://registry.yarnpkg.com/@glimmer/interfaces/-/interfaces-0.94.6.tgz#a4a2877730f37587326cab361de81cc0da71a823"
-  integrity sha512-sp/1WePvB/8O+jrcUHwjboNPTKrdGicuHKA9T/lh0vkYK2qM5Xz4i25lQMQ38tEMiw7KixrjHiTUiaXRld+IwA==
-  dependencies:
-    "@simple-dom/interface" "^1.4.0"
-    type-fest "^4.35.0"
-
 "@glimmer/interfaces@^0.51.1":
   version "0.51.1"
   resolved "https://registry.yarnpkg.com/@glimmer/interfaces/-/interfaces-0.51.1.tgz#c5637669ff83c630d91c700598b9963225d656f2"
   integrity sha512-ImwkFNj92RaeANQPlnSQ5kTtK18JzkY2FPE7N7Ktn3AvdXgM4P3puQzPuXhTn4UCBl6NZtN8YqCAy7kQ6eRC0w==
   dependencies:
     "@simple-dom/interface" "^1.4.0"
+
+"@glimmer/syntax@>= 0.95.0":
+  version "0.97.0"
+  resolved "https://registry.yarnpkg.com/@glimmer/syntax/-/syntax-0.97.0.tgz#50100a07d18502ee48793b057ef6a4f0d48a92d8"
+  integrity sha512-uDUqlAxU40eJHJjMUR6ffdpDp6W53gNvS9YZNrBbf77sUL5xUFsBAaReB3FuyVPbwRg09p5rviioUJ8nyg7BBA==
+  dependencies:
+    simple-html-tokenizer "^1.0.0"
 
 "@glimmer/syntax@^0.51.1":
   version "0.51.1"
@@ -3380,24 +3379,6 @@
     handlebars "^4.7.4"
     simple-html-tokenizer "^0.5.9"
 
-"@glimmer/syntax@^0.95.0":
-  version "0.95.0"
-  resolved "https://registry.yarnpkg.com/@glimmer/syntax/-/syntax-0.95.0.tgz#0d4c06bdae55087e3262b06d82c31a5586230fc5"
-  integrity sha512-W/PHdODnpONsXjbbdY9nedgIHpglMfOzncf/moLVrKIcCfeQhw2vG07Rs/YW8KeJCgJRCLkQsi+Ix7XvrurGAg==
-  dependencies:
-    "@glimmer/interfaces" "0.94.6"
-    "@glimmer/util" "0.94.8"
-    "@glimmer/wire-format" "0.94.8"
-    "@handlebars/parser" "~2.2.0"
-    simple-html-tokenizer "^0.5.11"
-
-"@glimmer/util@0.94.8":
-  version "0.94.8"
-  resolved "https://registry.yarnpkg.com/@glimmer/util/-/util-0.94.8.tgz#13eb1003c2f5df84aedd73907745ec02baf4f8f8"
-  integrity sha512-HfCKeZ74clF9BsPDBOqK/yRNa/ke6niXFPM6zRn9OVYw+ZAidLs7V8He/xljUHlLRL322kaZZY8XxRW7ALEwyg==
-  dependencies:
-    "@glimmer/interfaces" "0.94.6"
-
 "@glimmer/util@^0.51.1":
   version "0.51.1"
   resolved "https://registry.yarnpkg.com/@glimmer/util/-/util-0.51.1.tgz#db27afd2ee7191e8e399c272b9f7fbe05cc26691"
@@ -3406,18 +3387,6 @@
     "@glimmer/env" "0.1.7"
     "@glimmer/interfaces" "^0.51.1"
     "@simple-dom/interface" "^1.4.0"
-
-"@glimmer/wire-format@0.94.8":
-  version "0.94.8"
-  resolved "https://registry.yarnpkg.com/@glimmer/wire-format/-/wire-format-0.94.8.tgz#439877561779b7aa19040879ecf915b3cd8b5fbe"
-  integrity sha512-A+Cp5m6vZMAEu0Kg/YwU2dJZXyYxVJs2zI57d3CP6NctmX7FsT8WjViiRUmt5abVmMmRH5b8BUovqY6GSMAdrw==
-  dependencies:
-    "@glimmer/interfaces" "0.94.6"
-
-"@handlebars/parser@~2.2.0":
-  version "2.2.2"
-  resolved "https://registry.yarnpkg.com/@handlebars/parser/-/parser-2.2.2.tgz#f33395c3f0e66e791bc820b2b7ff13d9d0dc0491"
-  integrity sha512-n/SZW+12rwikx/f8YcSv9JCi5p9vn1Bnts9ZtVvfErG4h0gbjHI1H1ZMhVUnaOC7yzFc6PtsCKIK8XeTnL90Gw==
 
 "@hutson/parse-repository-url@^3.0.0":
   version "3.0.2"
@@ -10273,27 +10242,27 @@ ember-disable-prototype-extensions@1.1.3:
   resolved "https://registry.yarnpkg.com/ember-disable-prototype-extensions/-/ember-disable-prototype-extensions-1.1.3.tgz#1969135217654b5e278f9fe2d9d4e49b5720329e"
   integrity sha1-GWkTUhdlS14nj5/i2dTkm1cgMp4=
 
-ember-eslint-parser@^0.14.7:
-  version "0.14.9"
-  resolved "https://registry.yarnpkg.com/ember-eslint-parser/-/ember-eslint-parser-0.14.9.tgz#44157aa0cf0b9afc1c4fcb7d879b147b8c9fce57"
-  integrity sha512-42TiXJU7qK0xYokRhXyBYffId9u5gPokzQm28sCs5lRgj+XeYpdKUnpZuMpGwtPQs0TNGTS9UknBhDtOksqLFA==
+ember-eslint-parser@^0.16.0:
+  version "0.16.1"
+  resolved "https://registry.yarnpkg.com/ember-eslint-parser/-/ember-eslint-parser-0.16.1.tgz#21cb8fb952b8a973ec4b9d546bf5989ae582d078"
+  integrity sha512-1FSGhbknZwYG3nz3HK30lim4xVxM0B42ps5dOtrFrzz9cbdMtR5K+ftlOsfFjRLU7gL66zCJVVnsF1VuVlBSZg==
   dependencies:
-    "@glimmer/syntax" "^0.95.0"
+    "@glimmer/syntax" ">= 0.95.0"
     "@typescript-eslint/tsconfig-utils" "^8.57.1"
     content-tag "^4.1.1"
-    ember-estree "^0.6.10"
+    ember-estree "^0.9.0"
     eslint-scope "^9.1.2"
     html-tags "^5.1.0"
     mathml-tag-names "^4.0.0"
     svg-tags "^1.0.0"
 
-ember-estree@^0.6.10:
-  version "0.6.10"
-  resolved "https://registry.yarnpkg.com/ember-estree/-/ember-estree-0.6.10.tgz#99d39b9bea98ffc0d451e0a2ec4825a810c67825"
-  integrity sha512-5nItZGzvxHgoCdASQbn9qBzF4sdjSggUeZpXdihAanmYWm6XkObT/TlUvakYtoKret1/8gm0jNLwNPqZYwHtCw==
+ember-estree@^0.9.0:
+  version "0.9.0"
+  resolved "https://registry.yarnpkg.com/ember-estree/-/ember-estree-0.9.0.tgz#1afb37770ee88858680dcc914fa4be0a516ddba0"
+  integrity sha512-CExL0d6FbbffZaQkD0+zA5PaIgle3fbpzapuLVQ+QZfI2KLalnhuof0e85Zvfy/fh8+q9liw7dqUhQX4gibMBA==
   dependencies:
     "@glimmer/env" "^0.1.7"
-    "@glimmer/syntax" "^0.95.0"
+    "@glimmer/syntax" ">= 0.95.0"
     content-tag "^4.2.0"
     oxc-parser "^0.130.0"
 
@@ -10317,10 +10286,10 @@ ember-maybe-import-regenerator@1.0.0:
     ember-cli-babel "^7.26.6"
     regenerator-runtime "^0.13.2"
 
-ember-qunit@9.2.0:
-  version "9.2.0"
-  resolved "https://registry.yarnpkg.com/ember-qunit/-/ember-qunit-9.2.0.tgz#738a3c84e9a0b29729770d6ef84bac783ece712e"
-  integrity sha512-y/v9D7/wfH9fWh6p6NPNZ4KMJ97ZdowoASNmLvLrrzDYSVHJDbbbOfFMKLfdvHF942PHMlf6NulKVezO4yNfmw==
+ember-qunit@9.3.0:
+  version "9.3.0"
+  resolved "https://registry.yarnpkg.com/ember-qunit/-/ember-qunit-9.3.0.tgz#404f49297f7bbde3c3025483fdce7efa61ae260a"
+  integrity sha512-ADUjhlGR9suiGD9Hsdwjx06EQQCHWLqz5aFsOn0J4iDvADFBV7wVm4Ppx2DUXzEVq7kVG1C16dnnJZmyXHtLgA==
   dependencies:
     "@embroider/addon-shim" "^1.10.2"
     qunit-theme-ember "^1.0.0"
@@ -10351,10 +10320,10 @@ ember-source-channel-url@3.0.0, ember-source-channel-url@^3.0.0:
   dependencies:
     node-fetch "^2.6.0"
 
-ember-source@7.3.1:
-  version "7.3.1"
-  resolved "https://registry.yarnpkg.com/ember-source/-/ember-source-7.3.1.tgz#9b7874fc5418dd0248a9c3e0355b06907ce10f75"
-  integrity sha512-SUW2wZdQmhDsabN253DxgYvZyZFWzcVD/Db6pjVRbm4uipz9G4GrpXyjCGzSlujXuYNDohdGe16NUEHbTTaUKQ==
+ember-source@7.4.2:
+  version "7.4.2"
+  resolved "https://registry.yarnpkg.com/ember-source/-/ember-source-7.4.2.tgz#6d1697a6ebd28069aa2e5df66b173ec943a784cf"
+  integrity sha512-kYRAtXro5XDFzqKAXFHEYtzi2cBDzpqb4pD5asLfwhk19gXfxokEER+x6Lob0JACtmNYpP9vKR2f9yLi6dbc8g==
   dependencies:
     "@babel/core" "^7.24.4"
     "@embroider/addon-shim" "^1.10.2"
@@ -10758,17 +10727,17 @@ eslint-compat-utils@^0.5.1:
   dependencies:
     semver "^7.5.4"
 
-eslint-plugin-ember@13.6.1:
-  version "13.6.1"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-ember/-/eslint-plugin-ember-13.6.1.tgz#c8d2c2db4d9c11989e1d6fb3f55720a17b2be75e"
-  integrity sha512-TgS69WbBbaTP6kcnsZO2dlhlPsgWCGyEOu3nGY1PrreX6tKhevb2x6fDSKSeUQ38QH+q24ZwHLfcYNeao6hPwQ==
+eslint-plugin-ember@13.11.11:
+  version "13.11.11"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-ember/-/eslint-plugin-ember-13.11.11.tgz#b8c4ae9016c655f2b0528c9a32bb84a3bd3d4bc3"
+  integrity sha512-Xu1EUslEJ8+pDleakecvq+zxQ56gzjQzQrSSYXeOleP72VcmCvoUhEv44mDFLJVIeJj1qpUghytwNs6yUnaDZg==
   dependencies:
     "@ember-data/rfc395-data" "^0.0.4"
     aria-query "^5.3.2"
     axobject-query "^4.1.0"
     css-tree "^3.0.1"
     editorconfig "^3.0.2"
-    ember-eslint-parser "^0.14.7"
+    ember-eslint-parser "^0.16.0"
     ember-rfc176-data "^0.3.18"
     eslint-utils "^3.0.0"
     estraverse "^5.3.0"
@@ -10790,10 +10759,10 @@ eslint-plugin-es-x@^7.8.0:
     "@eslint-community/regexpp" "^4.11.0"
     eslint-compat-utils "^0.5.1"
 
-eslint-plugin-n@18.2.1:
-  version "18.2.1"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-n/-/eslint-plugin-n-18.2.1.tgz#6f0227d408ee82c06350902c7cb850e2c96d9f4e"
-  integrity sha512-aO3C9//yq8JIvYOi/T+jPvcZ9hZzpwzbR8esrYpFtgE9vpbyM8kn42AQOtIqYspVmpaSWr8X+nrlQuAJYxXAaw==
+eslint-plugin-n@18.6.0:
+  version "18.6.0"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-n/-/eslint-plugin-n-18.6.0.tgz#d199348c2f9354ff322e7a9ec87ffe8e6dd03834"
+  integrity sha512-/UcgYfzZhQ6E/b/j4B9gMt6PotgTrF9lT/qMYnPzXYax5UR127J60I1BoF1R1Oa0Kq7LGhY0JUEm93JucJIbWA==
   dependencies:
     "@eslint-community/eslint-utils" "^4.5.0"
     enhanced-resolve "^5.17.1"
@@ -10802,6 +10771,7 @@ eslint-plugin-n@18.2.1:
     globals "^15.11.0"
     globrex "^0.1.2"
     ignore "^5.3.2"
+    js-yaml "^5.4.1"
     semver "^7.6.3"
 
 eslint-scope@^4.0.3:
@@ -13461,10 +13431,10 @@ js-yaml@^3.13.0, js-yaml@^3.13.1, js-yaml@^3.15.0:
     argparse "^1.0.7"
     esprima "^4.0.0"
 
-js-yaml@^5.3.0:
-  version "5.5.0"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.5.0.tgz#ec843f09ffb2a54b6758a41eee109a1815d16442"
-  integrity sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==
+js-yaml@^5.3.0, js-yaml@^5.4.1:
+  version "5.6.0"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.0.tgz#e17aa1605da9959a9e04b758a721eaeae2730c15"
+  integrity sha512-fF1WnlbTX3gxmLf3gjj8qXnXFVMA1E7UcYQeUhI+FwyvAVE5kxaGqJWBIqBVyyxItIGfo3wU3xRzBJxR6iSG1g==
   dependencies:
     argparse "^3.0.3"
 
@@ -17997,6 +17967,11 @@ simple-html-tokenizer@^0.5.11, simple-html-tokenizer@^0.5.9:
   resolved "https://registry.yarnpkg.com/simple-html-tokenizer/-/simple-html-tokenizer-0.5.11.tgz#4c5186083c164ba22a7b477b7687ac056ad6b1d9"
   integrity sha512-C2WEK/Z3HoSFbYq8tI7ni3eOo/NneSPRoPpcM7WdLjFOArFuyXEjAoCdOC3DgMfRyziZQ1hCNR4mrNdWEvD0og==
 
+simple-html-tokenizer@^1.0.0:
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/simple-html-tokenizer/-/simple-html-tokenizer-1.0.0.tgz#1c5c20d70bbe434deb3a3f9736d7dd6574ae1c09"
+  integrity sha512-ydo9dHOcttfRxVWBglPk7jcBucsuva2zN+5SmUO5eXgUBlxFCZ9CwYEpF30ESzfKsckimVQE+GIbfsgM3mgSdQ==
+
 simple-sha1@^2.1.0:
   version "2.1.2"
   resolved "https://registry.yarnpkg.com/simple-sha1/-/simple-sha1-2.1.2.tgz#de40cbd5aae278fde8e3bb3250a35d74c67326b1"
@@ -19214,11 +19189,6 @@ type-fest@^0.8.0, type-fest@^0.8.1:
   version "0.8.1"
   resolved "https://registry.yarnpkg.com/type-fest/-/type-fest-0.8.1.tgz#09e249ebde851d3b1e48d27c105444667f17b83d"
   integrity sha512-4dbzIzqvjtgiM5rw1k5rEHtBANKmdudhGyBEajN01fEyhaAIhsoKNy6y7+IN93IfpFtwY9iqi7kD+xwKhQsNJA==
-
-type-fest@^4.35.0:
-  version "4.41.0"
-  resolved "https://registry.yarnpkg.com/type-fest/-/type-fest-4.41.0.tgz#6ae1c8e5731273c2bf1f58ad39cbae2c91a46c58"
-  integrity sha512-TeTSQ6H5YHvpqVwBRcnLDCBnDOHWYu7IvGbHT6N8AOymcr9PJGjc1GTtiWZTYg0NCgYwvnYWEkVChQAr9bjfwA==
 
 type-fest@^5.0.0:
   version "5.7.0"
