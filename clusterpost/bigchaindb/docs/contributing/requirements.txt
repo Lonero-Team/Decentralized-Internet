@@ -1,6 +1,6 @@
 Sphinx==9.2.0
 recommonmark==0.7.1
-sphinx-rtd-theme==3.1.0
+sphinx-rtd-theme==3.1.1
 wget
 packaging==26.3
 pygments==2.21.0 # not directly required, pinned by Snyk to avoid a vulnerability
