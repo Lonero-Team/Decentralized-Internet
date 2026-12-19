@@ -142,10 +142,10 @@
     json5 "^2.2.3"
     semver "^6.3.1"
 
-"@babel/eslint-parser@8.0.7":
-  version "8.0.7"
-  resolved "https://registry.yarnpkg.com/@babel/eslint-parser/-/eslint-parser-8.0.7.tgz#ae5b9f9bf09dae608fd6e696a6a7018c4a74650d"
-  integrity sha512-ik5I+U64QuQQPohw0A1wVWPR+vTRYVfWBDLOLc1KwZQ2SKayQLD52DgoB3W/kmwc4MP1E37qh7nZuDD9xsKYcA==
+"@babel/eslint-parser@8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/eslint-parser/-/eslint-parser-8.1.8.tgz#82ac381537a67235d46336ee4a051faf5c921736"
+  integrity sha512-PZPbPEMsiDYm/7XkqDTZIrwtDc7EI2uy9xM1jGH4WCfvB5wQ8u+2ZTYx+KYkD1e5Ys4k9Qf+SPbhKsifw4kLDQ==
   dependencies:
     eslint-scope "^9.1.0"
     eslint-visitor-keys "^5.0.0"
@@ -2618,6 +2618,16 @@
     "@codemirror/view" "^6.6.0"
     "@lezer/common" "^1.0.0"
 
+"@codemirror/autocomplete@^6.10.2":
+  version "6.20.4"
+  resolved "https://registry.yarnpkg.com/@codemirror/autocomplete/-/autocomplete-6.20.4.tgz#57230a6bca565f3643729f7f9bad6ca0322e6dd7"
+  integrity sha512-yF8RhOf2SXlg00+qtupzLhrglcas61boqaONiNcbPIebHCpJocpqTBA6dyrtUrQO47hqyTdeob/3XnYilT7TaQ==
+  dependencies:
+    "@codemirror/language" "^6.0.0"
+    "@codemirror/state" "^6.0.0"
+    "@codemirror/view" "^6.17.0"
+    "@lezer/common" "^1.0.0"
+
 "@codemirror/autocomplete@^6.20.0":
   version "6.20.0"
   resolved "https://registry.yarnpkg.com/@codemirror/autocomplete/-/autocomplete-6.20.0.tgz#db818c12dce892a93fb8abadc2426febb002f8c1"
@@ -2638,13 +2648,13 @@
     "@codemirror/view" "^6.17.0"
     "@lezer/common" "^1.0.0"
 
-"@codemirror/commands@^6.10.2":
-  version "6.10.2"
-  resolved "https://registry.yarnpkg.com/@codemirror/commands/-/commands-6.10.2.tgz#338bf53ab146de7bb26da4a1d32c6a6ff4d36b39"
-  integrity sha512-vvX1fsih9HledO1c9zdotZYUZnE4xV0m6i3m25s5DIfXofuprk6cRcLUZvSk3CASUbwjQX21tOGbkY2BH8TpnQ==
+"@codemirror/commands@^6.11.2":
+  version "6.11.2"
+  resolved "https://registry.yarnpkg.com/@codemirror/commands/-/commands-6.11.2.tgz#d6bea70b43842af826a1fd038f5018ac7af01e59"
+  integrity sha512-NbH6Q9lmcXvf9s5/mMJIwL2Hjl2NEdsN/dDlezGnaFOQgNZ59dT7ndKUf21/PIjJacD/Ti2Ifi4TsBkO6WHvsg==
   dependencies:
     "@codemirror/language" "^6.0.0"
-    "@codemirror/state" "^6.4.0"
+    "@codemirror/state" "^6.7.0"
     "@codemirror/view" "^6.27.0"
     "@lezer/common" "^1.1.0"
 
@@ -2863,6 +2873,19 @@
     "@lezer/lr" "^1.0.0"
     style-mod "^4.0.0"
 
+"@codemirror/language@^6.9.1":
+  version "6.13.1"
+  resolved "https://registry.yarnpkg.com/@codemirror/language/-/language-6.13.1.tgz#61eb04c0265102ff9bb24d9a3ee633d37e84e324"
+  integrity sha512-zfvU2r3TyylQLMj/te+5CnQ0rSqZi8B1oTCBbQkagcLW4Xc6imab6qN+pEJhsuNOLaJqiRyBXp9UhWA1DhVvDw==
+  dependencies:
+    "@codemirror/state" "^6.0.0"
+    "@codemirror/streamparser" "^6.0.0"
+    "@codemirror/view" "^6.23.0"
+    "@lezer/common" "^1.5.0"
+    "@lezer/highlight" "^1.0.0"
+    "@lezer/lr" "^1.0.0"
+    style-mod "^4.0.0"
+
 "@codemirror/legacy-modes@^6.5.2":
   version "6.5.2"
   resolved "https://registry.yarnpkg.com/@codemirror/legacy-modes/-/legacy-modes-6.5.2.tgz#7e2976c79007cd3fa9ed8a1d690892184a7f5ecf"
@@ -2911,6 +2934,11 @@
   integrity sha512-kAz+AncRtKuIknedxT1bq4XwXv4UowhbkHU1myPrtVb/jZtImWuV5BXzv5vK6i3kYACsdiZiQKFQQ5Mq7elW8w==
   dependencies:
     "@marijn/find-cluster-break" "^1.0.0"
+
+"@codemirror/streamparser@^6.0.0":
+  version "6.0.0"
+  resolved "https://registry.yarnpkg.com/@codemirror/streamparser/-/streamparser-6.0.0.tgz#cc48a8f67e9001222d69938fabab157d68ce59d6"
+  integrity sha512-JTFPF6xrfjt0mnfGPgzcLiMwYmvIyNaoizp8BYzv8FE8KrT6GBGDZ190rtt+O7Wke3gG/MFHyiY9YGNeimof4w==
 
 "@codemirror/view@^6.0.0", "@codemirror/view@^6.2.2", "@codemirror/view@^6.6.0":
   version "6.11.2"
@@ -3355,20 +3383,19 @@
   resolved "https://registry.yarnpkg.com/@glimmer/env/-/env-0.1.7.tgz#fd2d2b55a9029c6b37a6c935e8c8871ae70dfa07"
   integrity sha1-/S0rVakCnGs3psk16MiHGucN+gc=
 
-"@glimmer/interfaces@0.94.6":
-  version "0.94.6"
-  resolved "https://registry.yarnpkg.com/@glimmer/interfaces/-/interfaces-0.94.6.tgz#a4a2877730f37587326cab361de81cc0da71a823"
-  integrity sha512-sp/1WePvB/8O+jrcUHwjboNPTKrdGicuHKA9T/lh0vkYK2qM5Xz4i25lQMQ38tEMiw7KixrjHiTUiaXRld+IwA==
-  dependencies:
-    "@simple-dom/interface" "^1.4.0"
-    type-fest "^4.35.0"
-
 "@glimmer/interfaces@^0.51.1":
   version "0.51.1"
   resolved "https://registry.yarnpkg.com/@glimmer/interfaces/-/interfaces-0.51.1.tgz#c5637669ff83c630d91c700598b9963225d656f2"
   integrity sha512-ImwkFNj92RaeANQPlnSQ5kTtK18JzkY2FPE7N7Ktn3AvdXgM4P3puQzPuXhTn4UCBl6NZtN8YqCAy7kQ6eRC0w==
   dependencies:
     "@simple-dom/interface" "^1.4.0"
+
+"@glimmer/syntax@>= 0.95.0":
+  version "0.97.0"
+  resolved "https://registry.yarnpkg.com/@glimmer/syntax/-/syntax-0.97.0.tgz#50100a07d18502ee48793b057ef6a4f0d48a92d8"
+  integrity sha512-uDUqlAxU40eJHJjMUR6ffdpDp6W53gNvS9YZNrBbf77sUL5xUFsBAaReB3FuyVPbwRg09p5rviioUJ8nyg7BBA==
+  dependencies:
+    simple-html-tokenizer "^1.0.0"
 
 "@glimmer/syntax@^0.51.1":
   version "0.51.1"
@@ -3380,24 +3407,6 @@
     handlebars "^4.7.4"
     simple-html-tokenizer "^0.5.9"
 
-"@glimmer/syntax@^0.95.0":
-  version "0.95.0"
-  resolved "https://registry.yarnpkg.com/@glimmer/syntax/-/syntax-0.95.0.tgz#0d4c06bdae55087e3262b06d82c31a5586230fc5"
-  integrity sha512-W/PHdODnpONsXjbbdY9nedgIHpglMfOzncf/moLVrKIcCfeQhw2vG07Rs/YW8KeJCgJRCLkQsi+Ix7XvrurGAg==
-  dependencies:
-    "@glimmer/interfaces" "0.94.6"
-    "@glimmer/util" "0.94.8"
-    "@glimmer/wire-format" "0.94.8"
-    "@handlebars/parser" "~2.2.0"
-    simple-html-tokenizer "^0.5.11"
-
-"@glimmer/util@0.94.8":
-  version "0.94.8"
-  resolved "https://registry.yarnpkg.com/@glimmer/util/-/util-0.94.8.tgz#13eb1003c2f5df84aedd73907745ec02baf4f8f8"
-  integrity sha512-HfCKeZ74clF9BsPDBOqK/yRNa/ke6niXFPM6zRn9OVYw+ZAidLs7V8He/xljUHlLRL322kaZZY8XxRW7ALEwyg==
-  dependencies:
-    "@glimmer/interfaces" "0.94.6"
-
 "@glimmer/util@^0.51.1":
   version "0.51.1"
   resolved "https://registry.yarnpkg.com/@glimmer/util/-/util-0.51.1.tgz#db27afd2ee7191e8e399c272b9f7fbe05cc26691"
@@ -3406,18 +3415,6 @@
     "@glimmer/env" "0.1.7"
     "@glimmer/interfaces" "^0.51.1"
     "@simple-dom/interface" "^1.4.0"
-
-"@glimmer/wire-format@0.94.8":
-  version "0.94.8"
-  resolved "https://registry.yarnpkg.com/@glimmer/wire-format/-/wire-format-0.94.8.tgz#439877561779b7aa19040879ecf915b3cd8b5fbe"
-  integrity sha512-A+Cp5m6vZMAEu0Kg/YwU2dJZXyYxVJs2zI57d3CP6NctmX7FsT8WjViiRUmt5abVmMmRH5b8BUovqY6GSMAdrw==
-  dependencies:
-    "@glimmer/interfaces" "0.94.6"
-
-"@handlebars/parser@~2.2.0":
-  version "2.2.2"
-  resolved "https://registry.yarnpkg.com/@handlebars/parser/-/parser-2.2.2.tgz#f33395c3f0e66e791bc820b2b7ff13d9d0dc0491"
-  integrity sha512-n/SZW+12rwikx/f8YcSv9JCi5p9vn1Bnts9ZtVvfErG4h0gbjHI1H1ZMhVUnaOC7yzFc6PtsCKIK8XeTnL90Gw==
 
 "@hutson/parse-repository-url@^3.0.0":
   version "3.0.2"
@@ -3946,134 +3943,134 @@
     y-protocols "^1.0.5"
     yjs "^13.5.40"
 
-"@jupyterlab/application@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/application/-/application-4.6.6.tgz#b61b4e23d0b8c486a7e55a9a85d4912227519406"
-  integrity sha512-bbX8OLwryy/KGz6BO6y8jh4l5boejwSNbjoh1O5vnI8emohp9t0KxJ+3+Cxnv6VqFu99IL8rks9ROHL0G2+q1A==
+"@jupyterlab/application@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/application/-/application-4.7.0.tgz#deb4114857b5b9a43365eda21c4362b405862cce"
+  integrity sha512-nmtwuGJ/saDF+/3+gqCp3cXz1dDjavEHQ8gkMw7+x1ElC6kKJ4U7YEYA/LpB8qplFULDyYfN9JA/25aSbCitcg==
   dependencies:
     "@fortawesome/fontawesome-free" "^5.12.0"
-    "@jupyterlab/apputils" "^4.7.6"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/docregistry" "^4.6.6"
-    "@jupyterlab/rendermime" "^4.6.6"
-    "@jupyterlab/rendermime-interfaces" "^3.14.6"
-    "@jupyterlab/services" "^7.6.6"
-    "@jupyterlab/statedb" "^4.6.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@jupyterlab/ui-components" "^4.6.6"
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/application" "^2.4.9"
-    "@lumino/commands" "^2.3.3"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/polling" "^2.1.5"
-    "@lumino/properties" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/apputils" "^4.8.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/docregistry" "^4.7.0"
+    "@jupyterlab/rendermime" "^4.7.0"
+    "@jupyterlab/rendermime-interfaces" "^3.15.0"
+    "@jupyterlab/services" "^7.7.0"
+    "@jupyterlab/statedb" "^4.7.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@jupyterlab/ui-components" "^4.7.0"
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/application" "^2.4.12"
+    "@lumino/commands" "^2.3.4"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/polling" "^2.1.6"
+    "@lumino/properties" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/widgets" "^2.11.0"
 
-"@jupyterlab/apputils@^4.7.6":
-  version "4.7.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/apputils/-/apputils-4.7.6.tgz#1f49953960b1e871b33a42997d49f388a62c50b7"
-  integrity sha512-HGSxRV/ytDR9zPofR7bENKkWyqxV/w48xN2ctc1c7HKorkVvPSPv4XE8E1fT6R8vVV0YAqgrdi4MRiAi6cJGxQ==
+"@jupyterlab/apputils@^4.8.0":
+  version "4.8.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/apputils/-/apputils-4.8.0.tgz#b34c89f7d340da669533ba33404fcbbd99aeb044"
+  integrity sha512-zlDQCNYfXRucR3W31j2/CE1+y9S2UVFzCObmfn62NBdyhQlSNdMbrWGy/IFR3x40tYeXEsjTZIfkFBq06fFUbg==
   dependencies:
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/observables" "^5.6.6"
-    "@jupyterlab/rendermime-interfaces" "^3.14.6"
-    "@jupyterlab/services" "^7.6.6"
-    "@jupyterlab/settingregistry" "^4.6.6"
-    "@jupyterlab/statedb" "^4.6.6"
-    "@jupyterlab/statusbar" "^4.6.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@jupyterlab/ui-components" "^4.6.6"
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/commands" "^2.3.3"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/domutils" "^2.0.4"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/virtualdom" "^2.0.4"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/observables" "^5.7.0"
+    "@jupyterlab/rendermime-interfaces" "^3.15.0"
+    "@jupyterlab/services" "^7.7.0"
+    "@jupyterlab/settingregistry" "^4.7.0"
+    "@jupyterlab/statedb" "^4.7.0"
+    "@jupyterlab/statusbar" "^4.7.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@jupyterlab/ui-components" "^4.7.0"
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/commands" "^2.3.4"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/domutils" "^2.0.5"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/virtualdom" "^2.0.5"
+    "@lumino/widgets" "^2.11.0"
     "@types/react" "^18.0.26"
     react "^18.2.0"
-    sanitize-html "~2.12.1"
+    sanitize-html "~2.18.1"
 
-"@jupyterlab/attachments@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/attachments/-/attachments-4.6.6.tgz#97928a6bd39f4a1e36cefe9409a445a39287823d"
-  integrity sha512-I12a5AnATp44PH2K/94sNKf74gz3fJv1oOeIHCG0SMIIRj43OkAkTqoH0nl3d5yisvxPXgOL35/9/xb9TmtpPQ==
+"@jupyterlab/attachments@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/attachments/-/attachments-4.7.0.tgz#ff3d1ca098813f223a4689b5d8418fd066ba4106"
+  integrity sha512-vE40Cxf+iog8jfll0/14V3loCwwljIdMfNoF1hkzUazAZJl/SKxVMjsHJRN47oWMTvPbcgOZK63JsvkSxn5l6A==
   dependencies:
-    "@jupyterlab/nbformat" "^4.6.6"
-    "@jupyterlab/observables" "^5.6.6"
-    "@jupyterlab/rendermime" "^4.6.6"
-    "@jupyterlab/rendermime-interfaces" "^3.14.6"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/signaling" "^2.1.5"
+    "@jupyterlab/nbformat" "^4.7.0"
+    "@jupyterlab/observables" "^5.7.0"
+    "@jupyterlab/rendermime" "^4.7.0"
+    "@jupyterlab/rendermime-interfaces" "^3.15.0"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/signaling" "^2.1.6"
 
-"@jupyterlab/cells@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/cells/-/cells-4.6.6.tgz#d54c9d0230c25f110b5bcd3b4a30dfa877c2937c"
-  integrity sha512-sxkS6qRY48vXZeht/ywBwwU9PwC4y7IufDyKGEbSBpwOwl5NXIuzVILJneK6sr755MQXvTyf3axAEqTzmXLO2w==
+"@jupyterlab/cells@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/cells/-/cells-4.7.0.tgz#7ea6b9c508c105c02ecece0276387f4afd1c70d8"
+  integrity sha512-W/cKkZkV4nRLeb88qawU54zPnWtYuDU9gkpD97CjTEDV1yoQFciiNr6ldkP9E4UxeTvPDtWDROBwHYZh1cH/Cw==
   dependencies:
     "@codemirror/state" "^6.7.6"
     "@codemirror/view" "^6.43.15"
     "@jupyter/ydoc" "^4.0.0"
-    "@jupyterlab/apputils" "^4.7.6"
-    "@jupyterlab/attachments" "^4.6.6"
-    "@jupyterlab/codeeditor" "^4.6.6"
-    "@jupyterlab/codemirror" "^4.6.6"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/documentsearch" "^4.6.6"
-    "@jupyterlab/filebrowser" "^4.6.6"
-    "@jupyterlab/nbformat" "^4.6.6"
-    "@jupyterlab/observables" "^5.6.6"
-    "@jupyterlab/outputarea" "^4.6.6"
-    "@jupyterlab/rendermime" "^4.6.6"
-    "@jupyterlab/services" "^7.6.6"
-    "@jupyterlab/toc" "^6.6.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@jupyterlab/ui-components" "^4.6.6"
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/domutils" "^2.0.4"
-    "@lumino/dragdrop" "^2.1.8"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/polling" "^2.1.5"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/virtualdom" "^2.0.4"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/apputils" "^4.8.0"
+    "@jupyterlab/attachments" "^4.7.0"
+    "@jupyterlab/codeeditor" "^4.7.0"
+    "@jupyterlab/codemirror" "^4.7.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/documentsearch" "^4.7.0"
+    "@jupyterlab/filebrowser" "^4.7.0"
+    "@jupyterlab/nbformat" "^4.7.0"
+    "@jupyterlab/observables" "^5.7.0"
+    "@jupyterlab/outputarea" "^4.7.0"
+    "@jupyterlab/rendermime" "^4.7.0"
+    "@jupyterlab/services" "^7.7.0"
+    "@jupyterlab/toc" "^6.7.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@jupyterlab/ui-components" "^4.7.0"
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/domutils" "^2.0.5"
+    "@lumino/dragdrop" "^2.1.9"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/polling" "^2.1.6"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/virtualdom" "^2.0.5"
+    "@lumino/widgets" "^2.11.0"
     react "^18.2.0"
 
-"@jupyterlab/codeeditor@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/codeeditor/-/codeeditor-4.6.6.tgz#653dc1b8ed333ce18562ac5e7f6f15afda9207a0"
-  integrity sha512-dco3PsM3Kb/PqwJk6+Ha47kbgYXh6eclu8VWqrHBvbUrnZvmzED/lOyse09HjepCLQRNanfO4RdxnKo4SB2dtA==
+"@jupyterlab/codeeditor@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/codeeditor/-/codeeditor-4.7.0.tgz#ee7e9faf3d1526f2bcaa2ecbf25200368775531a"
+  integrity sha512-k+kciIKWf3k5yidyZO1sB7MnbDQAewgNT+Lbr9d9jxTYleASxWZxJ5/m8fE9hw+witXrdMWQ8qLg18sj202LOg==
   dependencies:
     "@codemirror/state" "^6.7.6"
     "@jupyter/ydoc" "^4.0.0"
-    "@jupyterlab/apputils" "^4.7.6"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/nbformat" "^4.6.6"
-    "@jupyterlab/observables" "^5.6.6"
-    "@jupyterlab/statusbar" "^4.6.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@jupyterlab/ui-components" "^4.6.6"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/dragdrop" "^2.1.8"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/apputils" "^4.8.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/nbformat" "^4.7.0"
+    "@jupyterlab/observables" "^5.7.0"
+    "@jupyterlab/statusbar" "^4.7.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@jupyterlab/ui-components" "^4.7.0"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/dragdrop" "^2.1.9"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/widgets" "^2.11.0"
     react "^18.2.0"
 
-"@jupyterlab/codemirror@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/codemirror/-/codemirror-4.6.6.tgz#1e1028ebdb7f29d2eafdc19d3a54e94238013ca8"
-  integrity sha512-XXhlntMKtqwnLjZyZiC2pM9+pys71wr/b4pO4/B3ymOBVJCh+66VNGfBf25vF953bsdLk4ot5vylHw4a40Ccrw==
+"@jupyterlab/codemirror@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/codemirror/-/codemirror-4.7.0.tgz#fc5a2abd0528f31ecc92bcf716451115373c8c0e"
+  integrity sha512-dPGnFMAjzIgqIK+7AVfJcuPv5F1S+gRMHOGnFdwVI1MYMCgvkAe/myHjN6TsMVIIu+fLzx+ThlkbmejHggcDVw==
   dependencies:
     "@codemirror/autocomplete" "^6.20.0"
-    "@codemirror/commands" "^6.10.2"
+    "@codemirror/commands" "^6.11.2"
     "@codemirror/lang-cpp" "^6.0.3"
     "@codemirror/lang-css" "^6.3.1"
     "@codemirror/lang-html" "^6.4.11"
@@ -4093,384 +4090,395 @@
     "@codemirror/state" "^6.7.6"
     "@codemirror/view" "^6.43.15"
     "@jupyter/ydoc" "^4.0.0"
-    "@jupyterlab/codeeditor" "^4.6.6"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/documentsearch" "^4.6.6"
-    "@jupyterlab/nbformat" "^4.6.6"
-    "@jupyterlab/translation" "^4.6.6"
+    "@jupyterlab/codeeditor" "^4.7.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/documentsearch" "^4.7.0"
+    "@jupyterlab/nbformat" "^4.7.0"
+    "@jupyterlab/translation" "^4.7.0"
     "@lezer/common" "^1.2.1"
     "@lezer/generator" "^1.7.0"
     "@lezer/highlight" "^1.2.0"
     "@lezer/markdown" "^1.3.0"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/signaling" "^2.1.5"
+    "@lumino/commands" "^2.3.4"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/signaling" "^2.1.6"
+    "@plutojl/lang-julia" "^1.2.0"
     yjs "^13.5.40"
 
-"@jupyterlab/coreutils@^6.6.6":
-  version "6.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/coreutils/-/coreutils-6.6.6.tgz#cb013bd2ccfa14c180a7cbc0086f363ac33672e5"
-  integrity sha512-spJGbZpXBYYlFeuB08Ym6AIJwPPFDW+rugRURiHtsyGUMOiHE6MyIfYyQbpE6vbqsPChBLw1zQ7PZ9R0mBC9mg==
+"@jupyterlab/coreutils@^6.7.0":
+  version "6.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/coreutils/-/coreutils-6.7.0.tgz#5b0ed7395720b2d692840657a4509341e4f6fe88"
+  integrity sha512-0Kqdd1ql12i36tvfgMvyZ3y9g0ElRoIfqC3qOvj6VNcWg9vR+D3hkc0EDJHGPDATqpKUntXvIfPnIUEkDgc04Q==
   dependencies:
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/signaling" "^2.1.5"
-    minimist "~1.2.0"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/signaling" "^2.1.6"
     path-browserify "^1.0.0"
     url-parse "~1.5.4"
 
-"@jupyterlab/docmanager@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/docmanager/-/docmanager-4.6.6.tgz#d9c7bb035181ab4d73af84eef53159dd6fdd80d0"
-  integrity sha512-xlhAC4gLVIC9bNa9Jj6aMj9fEXLW0QQJZCuMKITV59QIXesjJvkFVf0yc6MaogJ9PBIByxtLhDpeoJjkz8uYmQ==
+"@jupyterlab/docmanager@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/docmanager/-/docmanager-4.7.0.tgz#f1c49d69129fae0a485a30d160a15b1eb38625cf"
+  integrity sha512-bFKlPiYFWlN9uyGoWRh+flgnK5tfAIBU9I9iGa8HVemz5tK/qAVrfKSMl6JpAg40VwMJv5krMb7VP5XgY/f1SQ==
   dependencies:
-    "@jupyterlab/apputils" "^4.7.6"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/docregistry" "^4.6.6"
-    "@jupyterlab/rendermime" "^4.6.6"
-    "@jupyterlab/services" "^7.6.6"
-    "@jupyterlab/statedb" "^4.6.6"
-    "@jupyterlab/statusbar" "^4.6.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@jupyterlab/ui-components" "^4.6.6"
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/polling" "^2.1.5"
-    "@lumino/properties" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/apputils" "^4.8.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/docregistry" "^4.7.0"
+    "@jupyterlab/rendermime" "^4.7.0"
+    "@jupyterlab/services" "^7.7.0"
+    "@jupyterlab/statedb" "^4.7.0"
+    "@jupyterlab/statusbar" "^4.7.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@jupyterlab/ui-components" "^4.7.0"
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/polling" "^2.1.6"
+    "@lumino/properties" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/widgets" "^2.11.0"
     react "^18.2.0"
 
-"@jupyterlab/docregistry@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/docregistry/-/docregistry-4.6.6.tgz#8154a18add5d287fc67a7a6ae1dcda89dfb2ecbc"
-  integrity sha512-DF5a1tqBD4zy1vu2d7cEjCt07JzSvdQ/d+FrQBISnuLLlnf6cmkEUD1CedNVfxf8rT7aITQ1ZPF8aKZza7aQ7Q==
+"@jupyterlab/docregistry@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/docregistry/-/docregistry-4.7.0.tgz#da52d2a5003cd7230f16e886939a8561f57eaf3c"
+  integrity sha512-iksg264bzZFveMYRl14s/CPr4seRkdT2vdPjilLJZ9Z/elWIpW49jcFwYGxoCA4U1OakY33Fr50oMaBJJWHczQ==
   dependencies:
     "@jupyter/ydoc" "^4.0.0"
-    "@jupyterlab/apputils" "^4.7.6"
-    "@jupyterlab/codeeditor" "^4.6.6"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/observables" "^5.6.6"
-    "@jupyterlab/rendermime" "^4.6.6"
-    "@jupyterlab/rendermime-interfaces" "^3.14.6"
-    "@jupyterlab/services" "^7.6.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@jupyterlab/ui-components" "^4.6.6"
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/properties" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/apputils" "^4.8.0"
+    "@jupyterlab/codeeditor" "^4.7.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/observables" "^5.7.0"
+    "@jupyterlab/rendermime" "^4.7.0"
+    "@jupyterlab/rendermime-interfaces" "^3.15.0"
+    "@jupyterlab/services" "^7.7.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@jupyterlab/ui-components" "^4.7.0"
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/properties" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/widgets" "^2.11.0"
     react "^18.2.0"
 
-"@jupyterlab/documentsearch@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/documentsearch/-/documentsearch-4.6.6.tgz#240a16aafa9980d8f351c1d17747d4eaabc5de76"
-  integrity sha512-PLuKciqvU/BcPySyZxoMWSdXsQ7b7G8Fop72FD1wlEsG+5c+9pQXlJxXQ/ObRMJojQXC3Ze/G8oIKo05muUW7A==
+"@jupyterlab/documentsearch@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/documentsearch/-/documentsearch-4.7.0.tgz#a19d463fbc07bcb35b6b4c4e1fabc3eff95eaad6"
+  integrity sha512-ZsMvCSrU/oVY41tMwayNDdBbC7z/SiHhyGiMAWghZO5amB/Y6bmQ/q2NlLfIvcdVgh8I2BwYBQgVH+q0USS38g==
   dependencies:
-    "@jupyterlab/apputils" "^4.7.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@jupyterlab/ui-components" "^4.6.6"
-    "@lumino/commands" "^2.3.3"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/polling" "^2.1.5"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/apputils" "^4.8.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@jupyterlab/ui-components" "^4.7.0"
+    "@lumino/commands" "^2.3.4"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/polling" "^2.1.6"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/widgets" "^2.11.0"
     react "^18.2.0"
 
-"@jupyterlab/filebrowser@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/filebrowser/-/filebrowser-4.6.6.tgz#4505434793d0ec74cd1c34eb633632dcb352531c"
-  integrity sha512-hIYCM1QgRu9m3jVoLgQQJbX/B7NC7U6CWsV5RygI5gVBvHjYQFoSpsVuOjkcpaP4KmkSUAiRAaRYrk02tK2dGQ==
+"@jupyterlab/filebrowser@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/filebrowser/-/filebrowser-4.7.0.tgz#d0b93fb0a74937d1c76904166782a161b2171e3f"
+  integrity sha512-v7DQoNJeCUVO7YqRcb3FHtqwELKK4mBVm/WjaXliUhdxjyu32l4JC62Pd+FXkkM/18n2CzoDGhiPTGcFkpKdBg==
   dependencies:
-    "@jupyterlab/apputils" "^4.7.6"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/docmanager" "^4.6.6"
-    "@jupyterlab/docregistry" "^4.6.6"
-    "@jupyterlab/services" "^7.6.6"
-    "@jupyterlab/statedb" "^4.6.6"
-    "@jupyterlab/statusbar" "^4.6.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@jupyterlab/ui-components" "^4.6.6"
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/domutils" "^2.0.4"
-    "@lumino/dragdrop" "^2.1.8"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/polling" "^2.1.5"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/virtualdom" "^2.0.4"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/apputils" "^4.8.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/docmanager" "^4.7.0"
+    "@jupyterlab/docregistry" "^4.7.0"
+    "@jupyterlab/services" "^7.7.0"
+    "@jupyterlab/statedb" "^4.7.0"
+    "@jupyterlab/statusbar" "^4.7.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@jupyterlab/ui-components" "^4.7.0"
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/domutils" "^2.0.5"
+    "@lumino/dragdrop" "^2.1.9"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/polling" "^2.1.6"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/virtualdom" "^2.0.5"
+    "@lumino/widgets" "^2.11.0"
     react "^18.2.0"
 
-"@jupyterlab/lsp@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/lsp/-/lsp-4.6.6.tgz#477c670f886728d49c7462d67dace4839070866e"
-  integrity sha512-1D/lxehcboGTTZ6dhXAGqbw04aaSdJ4fZx8QgL6OUpSMc3CEHUFw4E4U7mF/+Bvf1W1/1+5uozA45JXhHDd/dg==
+"@jupyterlab/lsp@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/lsp/-/lsp-4.7.0.tgz#79affe7115cc1e573333f86432fdc129a38062dd"
+  integrity sha512-mLfyuElBrbUQiJlOTg59oxhEPZiRYu8Q/xekyzqWagmDCBOzxuVcq3vFG7YijYiddjQV79PkJ3aysxUQs/WAqw==
   dependencies:
-    "@jupyterlab/apputils" "^4.7.6"
-    "@jupyterlab/codeeditor" "^4.6.6"
-    "@jupyterlab/codemirror" "^4.6.6"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/docregistry" "^4.6.6"
-    "@jupyterlab/services" "^7.6.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/widgets" "^2.8.0"
-    lodash.mergewith "^4.6.1"
+    "@jupyterlab/apputils" "^4.8.0"
+    "@jupyterlab/codeeditor" "^4.7.0"
+    "@jupyterlab/codemirror" "^4.7.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/docregistry" "^4.7.0"
+    "@jupyterlab/services" "^7.7.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/widgets" "^2.11.0"
     vscode-jsonrpc "^8.2.0"
     vscode-languageserver-protocol "^3.17.0"
     vscode-ws-jsonrpc "~1.0.2"
 
-"@jupyterlab/markedparser-extension@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/markedparser-extension/-/markedparser-extension-4.6.6.tgz#8e3145b58603a6e2bc7eebd4c90ddce7c2c21dd2"
-  integrity sha512-TWDr0+beRl3LLyLK07tg2Y343OEDwU6u0CHnIkG4gxu7Jb9y9lGrllsZuOn6NYk2TE1gck1wq/IPBT/g0rUfYQ==
+"@jupyterlab/markedparser-extension@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/markedparser-extension/-/markedparser-extension-4.7.0.tgz#ae055543482a048fae7d08199b7857ff18026ea8"
+  integrity sha512-8N6ixKwgE2YIfns9SR5MxJ+DGAyhU07Lo3/BN7WVXy42qY+LR6glQ8GYFiuSsrjgB93LE3HOsTDqBwdsSaecHQ==
   dependencies:
-    "@jupyterlab/application" "^4.6.6"
-    "@jupyterlab/codemirror" "^4.6.6"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/mermaid" "^4.6.6"
-    "@jupyterlab/rendermime" "^4.6.6"
-    "@lumino/coreutils" "^2.2.2"
+    "@jupyterlab/application" "^4.7.0"
+    "@jupyterlab/codemirror" "^4.7.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/mermaid" "^4.7.0"
+    "@jupyterlab/rendermime" "^4.7.0"
+    "@lumino/coreutils" "^2.2.3"
     marked "^17.0.6"
     marked-gfm-heading-id "^4.1.4"
-    marked-mangle "^1.1.13"
 
-"@jupyterlab/mermaid@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/mermaid/-/mermaid-4.6.6.tgz#5b9629f261919a39a42d0a0c66a93ee7d6972f3f"
-  integrity sha512-nfy96Gqwbaoqs2sTzm1YC2b0UeRRIqvQem73NBpxqOMeN9BRmic1Wkh/9nsgIRkPeeCFnvNcOiyYQJ3D4QoLAg==
+"@jupyterlab/mermaid@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/mermaid/-/mermaid-4.7.0.tgz#e4a90841e452006fb4c4dc343e52a227e12708d3"
+  integrity sha512-GjPgliY7xzx9ivKLKnTCF0V2WmUoHKYEL1nG+eS0A2cwnVNBh5NBg30E17RP1g68Hrd/XNUK1YBSG6Da9A8wyA==
   dependencies:
-    "@jupyterlab/apputils" "^4.7.6"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/rendermime-interfaces" "^3.14.6"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/apputils" "^4.8.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/rendermime-interfaces" "^3.15.0"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/widgets" "^2.11.0"
     "@mermaid-js/layout-elk" "^0.2.1"
     mermaid "^11.15.0"
 
-"@jupyterlab/nbformat@^3.0.0 || ^4.0.0-alpha.21 || ^4.0.0", "@jupyterlab/nbformat@^4.6.6":
+"@jupyterlab/nbformat@^3.0.0 || ^4.0.0-alpha.21 || ^4.0.0":
   version "4.6.6"
   resolved "https://registry.yarnpkg.com/@jupyterlab/nbformat/-/nbformat-4.6.6.tgz#620a64cd7d2f36d30480dd76ca476863e76a47b0"
   integrity sha512-S8XID2kQi01gIEz1gD+wixPmv0mPmOQeTVlKmye/Esyj8oa2wUCTFORAQLvM3YaBjqbPNVlpAR6svAXqLjL3zg==
   dependencies:
     "@lumino/coreutils" "^2.2.2"
 
-"@jupyterlab/notebook@4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/notebook/-/notebook-4.6.6.tgz#cc9b3ff0dde1e1804ea34d6a11b6c89e28e29864"
-  integrity sha512-EOeNOh5U3KTvANNMaSiZxtsBsiCT30lU11sRE/5hWAXk6zTZ4/pqc4nTMhpwUUvwyuwaBhojqu26Fd3TW0Uxtg==
+"@jupyterlab/nbformat@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/nbformat/-/nbformat-4.7.0.tgz#139874497b71635c023043b6bc79c40f9d012870"
+  integrity sha512-i44h8vyjzX9wd0j8pMuKzuvc1ATGVrChvkITk6Nf9sCNVVD8UNTXI5oQpvrQnioNEiDmQus8demQX5e44Q7ZoA==
+  dependencies:
+    "@lumino/coreutils" "^2.2.3"
+
+"@jupyterlab/notebook@4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/notebook/-/notebook-4.7.0.tgz#8bee6a6f59adf82cdfdba38b2b03f4022ba55e65"
+  integrity sha512-gxNVj3HusvePT9jiVL0RdwkbziRVUSUO3aJxVs8f9uLSd+xjRRoIDk2XUwuVAY1t6sAprot+LPSCxKOKqHez1Q==
   dependencies:
     "@jupyter/ydoc" "^4.0.0"
-    "@jupyterlab/apputils" "^4.7.6"
-    "@jupyterlab/cells" "^4.6.6"
-    "@jupyterlab/codeeditor" "^4.6.6"
-    "@jupyterlab/codemirror" "^4.6.6"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/docregistry" "^4.6.6"
-    "@jupyterlab/documentsearch" "^4.6.6"
-    "@jupyterlab/lsp" "^4.6.6"
-    "@jupyterlab/markedparser-extension" "^4.6.6"
-    "@jupyterlab/nbformat" "^4.6.6"
-    "@jupyterlab/observables" "^5.6.6"
-    "@jupyterlab/rendermime" "^4.6.6"
-    "@jupyterlab/services" "^7.6.6"
-    "@jupyterlab/settingregistry" "^4.6.6"
-    "@jupyterlab/statusbar" "^4.6.6"
-    "@jupyterlab/toc" "^6.6.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@jupyterlab/ui-components" "^4.6.6"
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/commands" "^2.3.3"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/domutils" "^2.0.4"
-    "@lumino/dragdrop" "^2.1.8"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/polling" "^2.1.5"
-    "@lumino/properties" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/virtualdom" "^2.0.4"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/apputils" "^4.8.0"
+    "@jupyterlab/cells" "^4.7.0"
+    "@jupyterlab/codeeditor" "^4.7.0"
+    "@jupyterlab/codemirror" "^4.7.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/docregistry" "^4.7.0"
+    "@jupyterlab/documentsearch" "^4.7.0"
+    "@jupyterlab/lsp" "^4.7.0"
+    "@jupyterlab/markedparser-extension" "^4.7.0"
+    "@jupyterlab/nbformat" "^4.7.0"
+    "@jupyterlab/observables" "^5.7.0"
+    "@jupyterlab/outputarea" "^4.7.0"
+    "@jupyterlab/rendermime" "^4.7.0"
+    "@jupyterlab/services" "^7.7.0"
+    "@jupyterlab/settingregistry" "^4.7.0"
+    "@jupyterlab/statusbar" "^4.7.0"
+    "@jupyterlab/toc" "^6.7.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@jupyterlab/ui-components" "^4.7.0"
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/commands" "^2.3.4"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/domutils" "^2.0.5"
+    "@lumino/dragdrop" "^2.1.9"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/polling" "^2.1.6"
+    "@lumino/properties" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/virtualdom" "^2.0.5"
+    "@lumino/widgets" "^2.11.0"
     react "^18.2.0"
 
-"@jupyterlab/observables@^5.6.6":
-  version "5.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/observables/-/observables-5.6.6.tgz#b1a62709a6d361a47f9faee24bb5acbffae57092"
-  integrity sha512-rPg4smow4BesdhiDTE5fm27deFeS3vSw+A1C1dyXgJCASzL7J+M+jFIOQGZEqkkxWCqRJG08j9WFo5RYRFuDhA==
+"@jupyterlab/observables@^5.7.0":
+  version "5.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/observables/-/observables-5.7.0.tgz#8e401fbf817a1bd1a4d550860de402d8ea1463fe"
+  integrity sha512-4GceYGFaKJzbnrOJWt+HrzaxRKnQom5deEddfjKdJ7rr6PCqiNzbcs2mPOxTGTu38hOP/uyy3kzdn7Q5p6ORFw==
   dependencies:
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
 
-"@jupyterlab/outputarea@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/outputarea/-/outputarea-4.6.6.tgz#b1e874feb062e1d7b2f1ac7e04c0e909eb924297"
-  integrity sha512-BfVMEVG5BzT8Kkog/5gFqxPZV9UEZ07VIM6U3RA7er7/piqTpoCvHx001k6tlYj4PmZGEUz6QfpO5TU3JHM0Kg==
+"@jupyterlab/outputarea@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/outputarea/-/outputarea-4.7.0.tgz#8f41c0bfe34ae870d0c0bb03622752d0a005ff5e"
+  integrity sha512-pTsDYNKKeT4a6AXyKBksVVV0oLgaptMjQI6uEOgszKVFZT0QYG75/sjaxKFLZf/YSkwkseCcDy1MVWhk6p1PIA==
   dependencies:
-    "@jupyterlab/apputils" "^4.7.6"
-    "@jupyterlab/nbformat" "^4.6.6"
-    "@jupyterlab/observables" "^5.6.6"
-    "@jupyterlab/rendermime" "^4.6.6"
-    "@jupyterlab/rendermime-interfaces" "^3.14.6"
-    "@jupyterlab/services" "^7.6.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/properties" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/apputils" "^4.8.0"
+    "@jupyterlab/nbformat" "^4.7.0"
+    "@jupyterlab/observables" "^5.7.0"
+    "@jupyterlab/rendermime" "^4.7.0"
+    "@jupyterlab/rendermime-interfaces" "^3.15.0"
+    "@jupyterlab/services" "^7.7.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/properties" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/widgets" "^2.11.0"
 
-"@jupyterlab/rendermime-interfaces@^3.14.6":
-  version "3.14.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/rendermime-interfaces/-/rendermime-interfaces-3.14.6.tgz#6b87ae0fe07f520d7331d0895f7ac34fee47e6e3"
-  integrity sha512-WvSDIMz/19moQkIwj51xm7WMHPue53N1VU2/69jxoTCaiVofdCKK+Ota6qOGJyqdrXKxjjQv8lT00et9hdq2nA==
+"@jupyterlab/rendermime-interfaces@^3.15.0":
+  version "3.15.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/rendermime-interfaces/-/rendermime-interfaces-3.15.0.tgz#de7ba81a8b71f2691781ebc8aed32c354dc2526d"
+  integrity sha512-W6zxA05Kf7H3RiLaqeHrC3NX2ZfyDMl6fMpDw64G0OdQfZDjRWSG1QyBh22/YZIctu93xuqbXmj+DAcoe5eACA==
   dependencies:
-    "@lumino/coreutils" "^1.11.0 || ^2.2.2"
-    "@lumino/widgets" "^1.37.2 || ^2.8.0"
+    "@lumino/coreutils" "^1.11.0 || ^2.2.3"
+    "@lumino/widgets" "^1.37.2 || ^2.11.0"
 
-"@jupyterlab/rendermime@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/rendermime/-/rendermime-4.6.6.tgz#f161ba90cf3f867da2c80ed61458caf6e3e0ead8"
-  integrity sha512-TnHRoG5rdCJf2q0z8PQnt2KMmD4QdiPZEilae7aa48Xc44K0NovHkqmi2Rwjf/PD2+1Zfvjd5coIaEpi6fXasQ==
+"@jupyterlab/rendermime@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/rendermime/-/rendermime-4.7.0.tgz#40e809b53a57a25272dbc3a857350b64a5d47f66"
+  integrity sha512-nXH0ur+5F9GrLTckzINF7y5R08fpZeWKtwRQM4X5Od2duEZ0/WgBt5ODyR6RBEtdT8dV8QOLqHPSD1/LPefRfA==
   dependencies:
-    "@jupyterlab/apputils" "^4.7.6"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/nbformat" "^4.6.6"
-    "@jupyterlab/observables" "^5.6.6"
-    "@jupyterlab/rendermime-interfaces" "^3.14.6"
-    "@jupyterlab/services" "^7.6.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/widgets" "^2.8.0"
-    lodash.escape "^4.0.1"
+    "@jupyterlab/apputils" "^4.8.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/nbformat" "^4.7.0"
+    "@jupyterlab/observables" "^5.7.0"
+    "@jupyterlab/rendermime-interfaces" "^3.15.0"
+    "@jupyterlab/services" "^7.7.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/widgets" "^2.11.0"
 
-"@jupyterlab/services@^7.6.6":
-  version "7.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/services/-/services-7.6.6.tgz#dcaf16dfb794d422b82af82a2639be1c3d560323"
-  integrity sha512-EhjaH69qdWA7HfyM84kIjvE1o0vy1xELMfchGQ+NMgEWhzs4vVgkyazLVCrUM5XCy0cNJ/UcvwUGp/vlco/61Q==
+"@jupyterlab/services@^7.7.0":
+  version "7.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/services/-/services-7.7.0.tgz#98da0e733aeffa188a924deb7593c2dd9f376700"
+  integrity sha512-pSXy1+tWPg/YuWtOmOhpNoiEs96b6E6ttDjUIuTn8BXGuSha6gTHS7rbR0imxZ2ZQUdlDSk4tcMxy6Sr1C6SEQ==
   dependencies:
     "@jupyter/ydoc" "^4.0.0"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/nbformat" "^4.6.6"
-    "@jupyterlab/settingregistry" "^4.6.6"
-    "@jupyterlab/statedb" "^4.6.6"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/polling" "^2.1.5"
-    "@lumino/properties" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/nbformat" "^4.7.0"
+    "@jupyterlab/rendermime-interfaces" "^3.15.0"
+    "@jupyterlab/settingregistry" "^4.7.0"
+    "@jupyterlab/statedb" "^4.7.0"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/polling" "^2.1.6"
+    "@lumino/properties" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
     ws "^8.11.0"
 
-"@jupyterlab/settingregistry@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/settingregistry/-/settingregistry-4.6.6.tgz#7050cf3c42dc5d388923d7db21c21f4229d38d52"
-  integrity sha512-Kf00zjUFX3nZHD3PAdEqkT3heNgbTkVj4iV1ReF9bgr6F2B2fHA9+4qCq2ACEyk5nKut0e6UtcI+d8CNiuQTRQ==
+"@jupyterlab/settingregistry@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/settingregistry/-/settingregistry-4.7.0.tgz#c289e6b63edc33d46bc790eb470588bbb5704c84"
+  integrity sha512-PNLxbLjCLVSDg3giJTLAcvdiqeLLioovrkd+MGHdTJu8I+/D+YmNXxpNxyXso6YAFMrrwj3RIZvbsMAp3We/vA==
   dependencies:
-    "@jupyterlab/nbformat" "^4.6.6"
-    "@jupyterlab/statedb" "^4.6.6"
-    "@lumino/commands" "^2.3.3"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/signaling" "^2.1.5"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/nbformat" "^4.7.0"
+    "@jupyterlab/statedb" "^4.7.0"
+    "@lumino/commands" "^2.3.4"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/polling" "^2.1.6"
+    "@lumino/signaling" "^2.1.6"
     "@rjsf/utils" "^5.13.4"
     ajv "^8.12.0"
     json5 "^2.2.3"
 
-"@jupyterlab/statedb@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/statedb/-/statedb-4.6.6.tgz#7bcf88add490c36099b98e0273af6036ff107caa"
-  integrity sha512-qsOJi3SXltZpuTpKVhi10KDxfzI+iNCtNRz7PcxNq/9zkot8ICbTGpVD7q9sPQk+RH7LGijEgTnkvG/5LKmt7Q==
+"@jupyterlab/statedb@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/statedb/-/statedb-4.7.0.tgz#c752f09f38c97aa6762502872f09a00b928e2a1f"
+  integrity sha512-iHSllKrcH86U0QfT+K9JpcC3qjqJjJPyBG2SXDxjNKkL+b2he1PhABmBrZs3YWGkM1yy2ByBVvsCtCoBd2s6Mw==
   dependencies:
-    "@lumino/commands" "^2.3.3"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/properties" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
+    "@lumino/commands" "^2.3.4"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/properties" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
 
-"@jupyterlab/statusbar@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/statusbar/-/statusbar-4.6.6.tgz#6a0352822b022cb486b3a67b3124ce562e0efa93"
-  integrity sha512-39clDg6F/nhwunYu2xuR0TydXagj85snh+i6hq8PlHYtoWR1Lwb7DzkG9S20urJNCiMw0Idfq8eJEXkkhCnBgQ==
+"@jupyterlab/statusbar@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/statusbar/-/statusbar-4.7.0.tgz#266bdd54fa4e79ccfd1abfa197f34109a0e54942"
+  integrity sha512-8v2inWHxNRTSgUC1nzuDZD0Lec8t3dGAFfLJ0h96LFU8DH5AAjyk+97XEfo6hCJZ2DeySg9L8rpJVEeqHNlGTg==
   dependencies:
-    "@jupyterlab/ui-components" "^4.6.6"
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@jupyterlab/ui-components" "^4.7.0"
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/widgets" "^2.11.0"
     react "^18.2.0"
 
-"@jupyterlab/toc@^6.6.6":
-  version "6.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/toc/-/toc-6.6.6.tgz#097710ef11dd2c53d76520c76121bffb94e2c1a7"
-  integrity sha512-ba6+8k91Y1jkPScaOQRrpITDMVfurCcsAdkruT8LKFOGbnav/6tZnVoLcxCvWMds/OWSN3z5917RP8uayAJ3Hw==
+"@jupyterlab/toc@^6.7.0":
+  version "6.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/toc/-/toc-6.7.0.tgz#8b565e4320fcd5fd7761e29c3241a0948922c5ec"
+  integrity sha512-+zQlY35uVwB27LqMxc7E1gAk5a+GqI58UwCsUKm6mZcrdOCgvGMKkUGfo2avgcxJCmVRrN6BX82WgSkz5Yk7Og==
   dependencies:
     "@jupyter/react-components" "^0.17.1"
-    "@jupyterlab/apputils" "^4.7.6"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/docregistry" "^4.6.6"
-    "@jupyterlab/observables" "^5.6.6"
-    "@jupyterlab/rendermime" "^4.6.6"
-    "@jupyterlab/rendermime-interfaces" "^3.14.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@jupyterlab/ui-components" "^4.6.6"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/apputils" "^4.8.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/docregistry" "^4.7.0"
+    "@jupyterlab/observables" "^5.7.0"
+    "@jupyterlab/rendermime" "^4.7.0"
+    "@jupyterlab/rendermime-interfaces" "^3.15.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@jupyterlab/ui-components" "^4.7.0"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/widgets" "^2.11.0"
     react "^18.2.0"
 
-"@jupyterlab/translation@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/translation/-/translation-4.6.6.tgz#336057cdcfa0158a80cc2cab01098f2a6332e746"
-  integrity sha512-FNg+8fEypvxAfUgoVH13gTyijS+tGMX9VdFplXNdY17gg2dyHUVkGOnULbEH0ENQ1rE8nhXT0KoI+CXWcyzKwg==
+"@jupyterlab/translation@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/translation/-/translation-4.7.0.tgz#e6ee5ef56eacdf8d8e0af9e3c398559365845be2"
+  integrity sha512-ye4A9SJfoM7AdncVlylKAY1OxgzSL2pBsUgBIZGZ0EEADeE2y/oKQRx7Lj5y+Y/TK/c21/4Y1QvkjuXcj+enWQ==
   dependencies:
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/rendermime-interfaces" "^3.14.6"
-    "@jupyterlab/services" "^7.6.6"
-    "@jupyterlab/statedb" "^4.6.6"
-    "@lumino/coreutils" "^2.2.2"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/rendermime-interfaces" "^3.15.0"
+    "@jupyterlab/services" "^7.7.0"
+    "@jupyterlab/statedb" "^4.7.0"
+    "@lumino/coreutils" "^2.2.3"
 
-"@jupyterlab/ui-components@^4.6.6":
-  version "4.6.6"
-  resolved "https://registry.yarnpkg.com/@jupyterlab/ui-components/-/ui-components-4.6.6.tgz#2a70d25cb117b3026b71f47aeea205df1148fa1f"
-  integrity sha512-io1DSqTrTFzn+ORrtX/zx37oQbAjtvP+1uiSfECrqca/JIhJumVfpn94ZN0ZtoNTgsaZI4g+9NwANbZ+ioaRHQ==
+"@jupyterlab/ui-components@^4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@jupyterlab/ui-components/-/ui-components-4.7.0.tgz#cf2b377b150420bf75d62bb98463a4ac1efa1d18"
+  integrity sha512-NHUjVaMXxDGm0fSUrEqlsTSgRBDxC4hwQp3l6+T01t7AA+idlRwyB9eV/YkPxcDBBa/RGvyvmUF86+B55Lb+YA==
   dependencies:
     "@jupyter/react-components" "^0.17.1"
     "@jupyter/web-components" "^0.17.1"
-    "@jupyterlab/coreutils" "^6.6.6"
-    "@jupyterlab/observables" "^5.6.6"
-    "@jupyterlab/rendermime-interfaces" "^3.14.6"
-    "@jupyterlab/translation" "^4.6.6"
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/commands" "^2.3.3"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/polling" "^2.1.5"
-    "@lumino/properties" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/virtualdom" "^2.0.4"
-    "@lumino/widgets" "^2.8.0"
+    "@jupyterlab/coreutils" "^6.7.0"
+    "@jupyterlab/observables" "^5.7.0"
+    "@jupyterlab/rendermime-interfaces" "^3.15.0"
+    "@jupyterlab/translation" "^4.7.0"
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/commands" "^2.3.4"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/polling" "^2.1.6"
+    "@lumino/properties" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/virtualdom" "^2.0.5"
+    "@lumino/widgets" "^2.11.0"
     "@rjsf/core" "^5.13.4"
     "@rjsf/utils" "^5.13.4"
     react "^18.2.0"
@@ -4588,6 +4596,13 @@
   dependencies:
     "@lezer/common" "^1.0.0"
 
+"@lezer/lr@^1.4.0":
+  version "1.4.14"
+  resolved "https://registry.yarnpkg.com/@lezer/lr/-/lr-1.4.14.tgz#0f33df9a54c44834a98e3db94a8acacb19f36d9d"
+  integrity sha512-f1RBJ41YrcpBXZZyQ29T47mF0QiMlkyPzmAfjejqBIl4pbtsF2lXMVcxI6KR4JjDvT4Jn3Jl2KlQECP74L8r3Q==
+  dependencies:
+    "@lezer/common" "^1.0.0"
+
 "@lezer/markdown@^1.0.0":
   version "1.0.2"
   resolved "https://registry.yarnpkg.com/@lezer/markdown/-/markdown-1.0.2.tgz#8c804a9f6fe1ccca4a20acd2fd9fbe0fae1ae178"
@@ -4642,88 +4657,107 @@
   resolved "https://registry.yarnpkg.com/@lumino/algorithm/-/algorithm-2.0.4.tgz#be0efc037f6d84b1b5214e6d73d0bb8a4a64ac32"
   integrity sha512-gddBhESPqu25KWLeAK9Kz8tS9Ph7P45i0CNG7Ia4XMhK9PHLtTsBdJTC9jP+MqhbzC8zDT/4ekvYRV9ojRPj7Q==
 
-"@lumino/application@^2.4.9":
-  version "2.4.9"
-  resolved "https://registry.yarnpkg.com/@lumino/application/-/application-2.4.9.tgz#1a947978653780692c908d71adb660fb557e1bde"
-  integrity sha512-7TvwwgcB3+cyTAgfHA7vbLkRvwJMEcWRZAN5NirBu5Jh7itVCaNIWMtsr4wUn4lPqyANHpfzcd3hKx56JKNrVg==
-  dependencies:
-    "@lumino/commands" "^2.3.3"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/widgets" "^2.8.0"
+"@lumino/algorithm@^2.0.5":
+  version "2.0.5"
+  resolved "https://registry.yarnpkg.com/@lumino/algorithm/-/algorithm-2.0.5.tgz#1471b489a3a354838bcf0a7ce828b10b2a5d05d7"
+  integrity sha512-yW5k0IRrNlNDL9/hLOPr0XaMYf7YSZ5a/uJ++a92ziBe7v7a3xzBJ1+Awhb6fMyanE0Mz97UOQIsHa3vWB0UQA==
 
-"@lumino/collections@^2.0.4":
-  version "2.0.4"
-  resolved "https://registry.yarnpkg.com/@lumino/collections/-/collections-2.0.4.tgz#247ad491dc8c5a1da0ee570fc51e39e961919e32"
-  integrity sha512-D/Py9L5HET6+XUYGxFqDEEth4B65X2c7B/GQVRR8q5Fl7EArVL6e98ZXw8BMkuPcTNa0zlENpCKXzlcoJZxXgQ==
+"@lumino/application@^2.4.12":
+  version "2.4.12"
+  resolved "https://registry.yarnpkg.com/@lumino/application/-/application-2.4.12.tgz#827608c735ef085f275978e35310ce010747e837"
+  integrity sha512-baQDhrBE16x/xhKYVY8En7AtiPHFWLOC5k1lZYSTOK4LmSyBaIuPVVYRy1hGd1TWyR0DF20sPkNsbJDTKnVXaA==
   dependencies:
-    "@lumino/algorithm" "^2.0.4"
+    "@lumino/commands" "^2.3.4"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/widgets" "^2.11.0"
 
-"@lumino/commands@^2.3.3":
-  version "2.3.3"
-  resolved "https://registry.yarnpkg.com/@lumino/commands/-/commands-2.3.3.tgz#e594640d53bddfad9e9e536baf49649040022501"
-  integrity sha512-7Ci0QdFzt4NKFMhULr19sJPpOLHJw/oYlq6Pb0/Kq1s05+cIoLimr5wiyjkbAlNoGO/8A8SEBGHy3uctZz6G3A==
+"@lumino/collections@^2.0.5":
+  version "2.0.5"
+  resolved "https://registry.yarnpkg.com/@lumino/collections/-/collections-2.0.5.tgz#d939d810bfc181108090dc22183567309d232df1"
+  integrity sha512-iRthCb6cMoq1rcd4OC8dNFU7v/YbJOw647kzqrMxLPlQmMeeY5wHxF/W9qCb01VUI3zyxvh0/ND4DHB4mruJfA==
   dependencies:
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/domutils" "^2.0.4"
-    "@lumino/keyboard" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/virtualdom" "^2.0.4"
+    "@lumino/algorithm" "^2.0.5"
 
-"@lumino/coreutils@^1.11.0 || ^2.0.0", "@lumino/coreutils@^1.11.0 || ^2.2.2", "@lumino/coreutils@^2.2.2":
+"@lumino/commands@^2.3.4":
+  version "2.3.4"
+  resolved "https://registry.yarnpkg.com/@lumino/commands/-/commands-2.3.4.tgz#624015cdb4294277a474daa845b376f7842f1d5e"
+  integrity sha512-bmCdM7jxX25s9ydKZcWmF7xL051MsG5fJ9IyCHoOPcKm3keuwX3wY1PpVERuooUvU6zZfI7+LFaolWX0eCs2Hw==
+  dependencies:
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/domutils" "^2.0.5"
+    "@lumino/keyboard" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/virtualdom" "^2.0.5"
+
+"@lumino/coreutils@^1.11.0 || ^2.0.0", "@lumino/coreutils@^2.2.2":
   version "2.2.2"
   resolved "https://registry.yarnpkg.com/@lumino/coreutils/-/coreutils-2.2.2.tgz#7aca9fbfcfb0c0388c11896a6d98a6dd0c1f90e6"
   integrity sha512-zaKJaK7rawPATn2BGHkbMrR6oK3s9PxNe9KreLwWF2dB4ZBHDiEmNLRyHRorfJ7XqVOEXAsAAj0jFn+qJPC/4Q==
   dependencies:
     "@lumino/algorithm" "^2.0.4"
 
-"@lumino/disposable@^1.10.0 || ^2.0.0", "@lumino/disposable@^2.1.5":
+"@lumino/coreutils@^1.11.0 || ^2.2.3", "@lumino/coreutils@^2.2.3":
+  version "2.2.3"
+  resolved "https://registry.yarnpkg.com/@lumino/coreutils/-/coreutils-2.2.3.tgz#81689c1b386d54630f89a85779959560e4c22bf0"
+  integrity sha512-YxmayMeq8VJCPqo1okpsA3oOoz0eZeG5qedOLmopm+N/GwQT7S34QPPts49omVUwTJ0Xo8fGzOsxnS/LwnVl1Q==
+  dependencies:
+    "@lumino/algorithm" "^2.0.5"
+
+"@lumino/disposable@^1.10.0 || ^2.0.0":
   version "2.1.5"
   resolved "https://registry.yarnpkg.com/@lumino/disposable/-/disposable-2.1.5.tgz#808e47b51f8cd21a027d753a7b5c2f2fe96d4efc"
   integrity sha512-hO9AkJK0oEGzxopuxI8LaZqwzSNwXJTGCdr5K4gh6al+zxpN7rOCh6Aq3zDxkIHJU4zybxv8r02ardx9XJsG3A==
   dependencies:
     "@lumino/signaling" "^2.1.5"
 
-"@lumino/domutils@^2.0.4":
-  version "2.0.4"
-  resolved "https://registry.yarnpkg.com/@lumino/domutils/-/domutils-2.0.4.tgz#e625909d8c45ab310106d73cf8525b49c759f04f"
-  integrity sha512-naYGUQn3e0CLtz/tjKOZP8SOBg0SW7EguhkxLpNUXlVUvx7rVsfr0VI22FVL+jgI0FbxXpEkxpSMxtK73jxJAg==
-
-"@lumino/dragdrop@^2.1.8":
-  version "2.1.8"
-  resolved "https://registry.yarnpkg.com/@lumino/dragdrop/-/dragdrop-2.1.8.tgz#4dd00b28487ff3bd7be54dbad0f8d870abf811c1"
-  integrity sha512-5sBYkTka598+XsgjY2tWOC+WYCh9NEgx8RhLvQ3x+V182YhcpEXw38RWGQZyNpQ4m4vtQWKv42A26q+ae6sMwg==
+"@lumino/disposable@^2.1.6":
+  version "2.1.6"
+  resolved "https://registry.yarnpkg.com/@lumino/disposable/-/disposable-2.1.6.tgz#32f3d184ad00d1ca1994a80a99493fee764d4249"
+  integrity sha512-mTDBsftt+dWkP3MeeLuYjJ7mtOcrMld6Pq4h7EY6HzhPSdPXzvQELZ29vpc1lq6EWz/fzCfpoE+W8AzNUCHTLg==
   dependencies:
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
+    "@lumino/signaling" "^2.1.6"
 
-"@lumino/keyboard@^2.0.4":
-  version "2.0.4"
-  resolved "https://registry.yarnpkg.com/@lumino/keyboard/-/keyboard-2.0.4.tgz#1fd9f74256bb5424d79f036fd07d0f2319fc47da"
-  integrity sha512-kIVkdSz8F5wtZr8hZp0CMX+E0eMCOnFH6XCT7j2UBQ80ERJHFy0eX+IbNo3dtRQ7+CcDhBV4hQquFNFa+/04QQ==
+"@lumino/domutils@^2.0.5":
+  version "2.0.5"
+  resolved "https://registry.yarnpkg.com/@lumino/domutils/-/domutils-2.0.5.tgz#c55897ff6b97a88e40721fa6e7736f6b32e3dfd1"
+  integrity sha512-4zsSqWqAHvOFJTtvyAZsQu7qL5ZZRu37mTzppZNAI3a91jlIben3NbAMGZiyZeAnv3b9Z7S5sPOVWZKkJyhegg==
 
-"@lumino/messaging@^2.0.4":
-  version "2.0.4"
-  resolved "https://registry.yarnpkg.com/@lumino/messaging/-/messaging-2.0.4.tgz#6103ee5948be2ef608a8dc03e137d822c9ca1b24"
-  integrity sha512-NbZnchAPOciSe9Qn/g6EzG0LRaw7bygFIXbCD440ZhzvugdBeAerwYhrA795jkXPNrrl3olp5AlO0cBB/XZNtg==
+"@lumino/dragdrop@^2.1.9":
+  version "2.1.9"
+  resolved "https://registry.yarnpkg.com/@lumino/dragdrop/-/dragdrop-2.1.9.tgz#888fbf6774698df7a6ada3fbcbc77f07cc61e792"
+  integrity sha512-gwkdJNLrRE8GVh4Z70Yj5fhpasQNDkt8Z/aOneQbL4T1bpsMTwzdn3t/2pIZaWngrEqCGnj0ofUUuQAYZuQMyw==
   dependencies:
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/collections" "^2.0.4"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
 
-"@lumino/polling@^2.1.5":
-  version "2.1.5"
-  resolved "https://registry.yarnpkg.com/@lumino/polling/-/polling-2.1.5.tgz#ef31ecbc1b4e18408415d76ca7c6ffa5d58a054b"
-  integrity sha512-YhQRWTNRVSi5R5uatwh1jkxASY5JKyAGWmtnfQOZWLDUFmsIjOTsS8NaYg1BgneZjWM3fbA18dCDDT7PPs5X1g==
+"@lumino/keyboard@^2.0.5":
+  version "2.0.5"
+  resolved "https://registry.yarnpkg.com/@lumino/keyboard/-/keyboard-2.0.5.tgz#c4010f0e4178a1439de75c5472f4a98f53b99285"
+  integrity sha512-YB7kmE0+ZeZ6oN/Qps6Ln8MXe4rZQh+27ex4GTJuxTMvvbqFhDW6mc/zN6av22HYxDlOF55YlzNhjk2LpD8k7A==
+
+"@lumino/messaging@^2.0.5":
+  version "2.0.5"
+  resolved "https://registry.yarnpkg.com/@lumino/messaging/-/messaging-2.0.5.tgz#a95cef7df18f49c45d6af2a08a986f479612dfa8"
+  integrity sha512-LNvV9xW6pkVuW8n4vFYxboJFOtt2WRJZMrg3Ta6C6LcfazVQy+ubiC8GRqBMq2ufZ1zclOWQII5QFC1wxFm6dg==
   dependencies:
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/signaling" "^2.1.5"
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/collections" "^2.0.5"
 
-"@lumino/properties@^2.0.4":
-  version "2.0.4"
-  resolved "https://registry.yarnpkg.com/@lumino/properties/-/properties-2.0.4.tgz#eb0228fcd245f2d6b49ba3c19ac7f515aa030083"
-  integrity sha512-XsL2qLZk+1FbfuTrkyjciI8PMDw3YcaBkqVQ+iv7OOJf9bUlrmTpCMY0Hu5d3hV2W3TWlRsdbvRRLEBJSKv0iA==
+"@lumino/polling@^2.1.6":
+  version "2.1.6"
+  resolved "https://registry.yarnpkg.com/@lumino/polling/-/polling-2.1.6.tgz#bebc703af34102debd53ae6e9127e5a1697b921d"
+  integrity sha512-q1+Ii2AH8rdLoeJvvjpNnmQU0PcDSXLVm0+XO447eJwYFRg56zjvZ/ZrbFUwPA0jz0xf2hbeHkdyAkmcVI4Qcw==
+  dependencies:
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/signaling" "^2.1.6"
+
+"@lumino/properties@^2.0.5":
+  version "2.0.5"
+  resolved "https://registry.yarnpkg.com/@lumino/properties/-/properties-2.0.5.tgz#211ca2fbabbf831a37e4e03cf0938c98112954ab"
+  integrity sha512-+Yoo9lb/hzNKFXpkRaEC4r7aMe8prbEhscAbA/vyzqmY4NYjZsiqhxHUgyKgtGHosrrpY59Qv4ha+5csU08zsw==
 
 "@lumino/signaling@^1.10.0 || ^2.0.0", "@lumino/signaling@^2.1.5":
   version "2.1.5"
@@ -4733,29 +4767,37 @@
     "@lumino/algorithm" "^2.0.4"
     "@lumino/coreutils" "^2.2.2"
 
-"@lumino/virtualdom@^2.0.4":
-  version "2.0.4"
-  resolved "https://registry.yarnpkg.com/@lumino/virtualdom/-/virtualdom-2.0.4.tgz#684d911b31f1fea874804cf404f12f8c969fe0fd"
-  integrity sha512-7MFthA9KUsqZTGm/D98FZt1QupjIGyd3XyB4SIugn6DQAqhjBiyykCZydnRq3qmuMHybQel33dNIbHpzyNyQwA==
+"@lumino/signaling@^2.1.6":
+  version "2.1.6"
+  resolved "https://registry.yarnpkg.com/@lumino/signaling/-/signaling-2.1.6.tgz#bdf909d9f6c1a65a610dbab487d47d365e9d4e3f"
+  integrity sha512-PEB2nuNyippF/vj28oiDm7Zy8vAeVq07NE59L79GhaTe9i37TCjtA3+67DJnVGn1+fQPfexs6HdrY/90JFFwiw==
   dependencies:
-    "@lumino/algorithm" "^2.0.4"
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/coreutils" "^2.2.3"
 
-"@lumino/widgets@^1.37.2 || ^2.8.0", "@lumino/widgets@^2.8.0":
-  version "2.8.0"
-  resolved "https://registry.yarnpkg.com/@lumino/widgets/-/widgets-2.8.0.tgz#d928e504eedb1c4ffda8c98a54d51a22aa78e40a"
-  integrity sha512-mgWcbxxolqC58mpN4HcPKQvZ1AzQFStonsffaIsR4Kor2vRhc7+RFc0hd5VnhgJowvoFmmREQhZW8ETR1ydCVw==
+"@lumino/virtualdom@^2.0.5":
+  version "2.0.5"
+  resolved "https://registry.yarnpkg.com/@lumino/virtualdom/-/virtualdom-2.0.5.tgz#8e79c5fe2f0cfff7a7f3ddb1c5ee244b7651b01e"
+  integrity sha512-Qgvtv9Iruny+p2y/jPWo9tOcUqS+Nlcwg14+m+xJEclFyVTpY8gGJKTDY8Y1wVO5PpQjRPNdbF8lxzrGR/89IA==
   dependencies:
-    "@lumino/algorithm" "^2.0.4"
-    "@lumino/commands" "^2.3.3"
-    "@lumino/coreutils" "^2.2.2"
-    "@lumino/disposable" "^2.1.5"
-    "@lumino/domutils" "^2.0.4"
-    "@lumino/dragdrop" "^2.1.8"
-    "@lumino/keyboard" "^2.0.4"
-    "@lumino/messaging" "^2.0.4"
-    "@lumino/properties" "^2.0.4"
-    "@lumino/signaling" "^2.1.5"
-    "@lumino/virtualdom" "^2.0.4"
+    "@lumino/algorithm" "^2.0.5"
+
+"@lumino/widgets@^1.37.2 || ^2.11.0", "@lumino/widgets@^2.11.0":
+  version "2.11.0"
+  resolved "https://registry.yarnpkg.com/@lumino/widgets/-/widgets-2.11.0.tgz#c8d9fe24007f7d6d463f52f281b1cf92d6b24e11"
+  integrity sha512-daVUxzezbjrwi6/VN1YH6wE0sFWzY2WJYfeYdRYd1ZGuYrfKU6Y4MT4vwQGQzwxD8/QQXhf1tqKM3ZFAEt8itw==
+  dependencies:
+    "@lumino/algorithm" "^2.0.5"
+    "@lumino/commands" "^2.3.4"
+    "@lumino/coreutils" "^2.2.3"
+    "@lumino/disposable" "^2.1.6"
+    "@lumino/domutils" "^2.0.5"
+    "@lumino/dragdrop" "^2.1.9"
+    "@lumino/keyboard" "^2.0.5"
+    "@lumino/messaging" "^2.0.5"
+    "@lumino/properties" "^2.0.5"
+    "@lumino/signaling" "^2.1.6"
+    "@lumino/virtualdom" "^2.0.5"
 
 "@marijn/buildtool@^0.1.6":
   version "0.1.6"
@@ -5436,6 +5478,25 @@
   version "0.11.0"
   resolved "https://registry.yarnpkg.com/@pkgjs/parseargs/-/parseargs-0.11.0.tgz#a77ea742fab25775145434eb1d2328cf5013ac33"
   integrity sha512-+1VkjdD0QBLPodGrJUeqarH8VAIvQODIbwh9XpP5Syisf7YoQgsJKPNFoqqLQlu+VQ/tVSshMR6loPMn8U+dPg==
+
+"@plutojl/lang-julia@^1.2.0":
+  version "1.2.0"
+  resolved "https://registry.yarnpkg.com/@plutojl/lang-julia/-/lang-julia-1.2.0.tgz#9051478c47fd45f298cb099f29ce111afe6fe927"
+  integrity sha512-xItjyoS4HFj4BrvehQHCa47fh7I3kvvWkNNK6TIEva1fxQ/aYP8FL+4M7axntH/p/ZGh2vKMWia/GZ+gcgdJ4w==
+  dependencies:
+    "@codemirror/autocomplete" "^6.10.2"
+    "@codemirror/language" "^6.9.1"
+    "@lezer/common" "^1.1.0"
+    "@plutojl/lezer-julia" "^1.2.0"
+
+"@plutojl/lezer-julia@^1.2.0":
+  version "1.2.0"
+  resolved "https://registry.yarnpkg.com/@plutojl/lezer-julia/-/lezer-julia-1.2.0.tgz#a4cc91870056cc072ce0fb0de95f3949ed05b0d5"
+  integrity sha512-7r14LZlBf7GGCDfS1ywbpiyJBSMlqQQJoa87s/WF4BnqaHklZsXPc0Ib/3tIp24BSTZryJvaSelGjO2VF3geRA==
+  dependencies:
+    "@lezer/common" "^1.2.1"
+    "@lezer/highlight" "^1.2.0"
+    "@lezer/lr" "^1.4.0"
 
 "@pm2/js-api@0.8.1":
   version "0.8.1"
@@ -9374,6 +9435,11 @@ dayjs@^1.11.20:
   resolved "https://registry.yarnpkg.com/dayjs/-/dayjs-1.11.21.tgz#57f87562e62de76f3c704bd2b8d522fc33068eb2"
   integrity sha512-98IT+HOahAisibz/yjKbzuOBwYcjJ7BCLPzARyHiyEBmRz4fatF+KPJszEHXsGYjUG234aH/cOjW1wwTbKUZlA==
 
+dayjs@^1.11.23:
+  version "1.11.23"
+  resolved "https://registry.yarnpkg.com/dayjs/-/dayjs-1.11.23.tgz#b0a363506dde5f36cf5075e42ebe8115165a8c79"
+  integrity sha512-QDTCU0M0MxR3hQfnlDJfwekQiaanm1ubOD231u73WBckQ/fsamwRLiE2GBz6D3a/xF1NgfiDLJjXBa1hYOYTtQ==
+
 debug@2.6.9, debug@^2.1.1, debug@^2.1.3, debug@^2.2.0, debug@^2.6.8, debug@^2.6.9:
   version "2.6.9"
   resolved "https://registry.yarnpkg.com/debug/-/debug-2.6.9.tgz#5d128515df134ff327e90a4c93f4e077a536341f"
@@ -9460,11 +9526,6 @@ deep-is@~0.1.3:
   version "0.1.4"
   resolved "https://registry.yarnpkg.com/deep-is/-/deep-is-0.1.4.tgz#a6f2dce612fadd2ef1f519b73551f17e85199831"
   integrity sha512-oIPzksmTg4/MriiaYGO+okXDT7ztn/w3Eptv/+gSIdMdKsJo0u4CfYNFJPy+4SKMuCqGw2wxnA+URMg3t8a/bQ==
-
-deepmerge@^4.2.2:
-  version "4.2.2"
-  resolved "https://registry.yarnpkg.com/deepmerge/-/deepmerge-4.2.2.tgz#44d2ea3679b8f4d4ffba33f03d865fc1e7bf4955"
-  integrity sha512-FJ3UgI4gIl+PHZm53knsuSFpE+nESMr7M4v9QcgB7S63Kj/6WqMiFQJpBBYz1Pt+66bZpP3Q7Lye0Oo9MPKEdg==
 
 default-require-extensions@^3.0.0:
   version "3.0.0"
@@ -9679,6 +9740,15 @@ dom-serializer@^2.0.0:
     domhandler "^5.0.2"
     entities "^4.2.0"
 
+dom-serializer@^3.2.0:
+  version "3.2.0"
+  resolved "https://registry.yarnpkg.com/dom-serializer/-/dom-serializer-3.2.0.tgz#6ec97b581031b7520a48f908785fe80e5edc2c23"
+  integrity sha512-qSwy2wBIDAEcElArdIvo2TIarfWJuyKrtmNFPQ43l3ADeEdvXxTcmjFKb+Xw+1ryolATMQLCsecVnypTnFeHKg==
+  dependencies:
+    domelementtype "^3.0.0"
+    domhandler "^6.0.0"
+    entities "^9.0.0"
+
 domelementtype@1:
   version "1.3.1"
   resolved "https://registry.yarnpkg.com/domelementtype/-/domelementtype-1.3.1.tgz#d048c44b37b0d10a7f2a3d5fee3f4333d790481f"
@@ -9694,6 +9764,11 @@ domelementtype@^2.3.0:
   resolved "https://registry.yarnpkg.com/domelementtype/-/domelementtype-2.3.0.tgz#5c45e8e869952626331d7aab326d01daf65d589d"
   integrity sha512-OLETBj6w0OsagBwdXnPdN0cnMfF9opN69co+7ZrbfPGrdpPVNBUj02spi6B1N7wChLQiPn4CSH/zJvXw56gmHw==
 
+domelementtype@^3.0.0:
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/domelementtype/-/domelementtype-3.0.0.tgz#e6c0a24bd39ca5eb7ea67a98d2f699497d7bcc55"
+  integrity sha512-umCQid3jKbDmVjx8jGaW7uUykm4DEUeyV21hPxNMo2nV955DhUThwqyOIDtreepP31hl84X7G5U9ZfsWvIB3Pg==
+
 domhandler@2.3:
   version "2.3.0"
   resolved "https://registry.yarnpkg.com/domhandler/-/domhandler-2.3.0.tgz#2de59a0822d5027fabff6f032c2b25a2a8abe738"
@@ -9707,6 +9782,13 @@ domhandler@^5.0.2, domhandler@^5.0.3:
   integrity sha512-cgwlv/1iFQiFnU96XXgROh8xTeetsnJiDsTc7TYCLFd9+/WNkIqPTxiM/8pSd8VIrhXGTf1Ny1q1hquVqDJB5w==
   dependencies:
     domelementtype "^2.3.0"
+
+domhandler@^6.0.0:
+  version "6.0.1"
+  resolved "https://registry.yarnpkg.com/domhandler/-/domhandler-6.0.1.tgz#75f351a03a6e10c35e08418f9cf0d287e00797cf"
+  integrity sha512-gYzvtM72ZtxQO0T048kd6HWSbbGCNOUwcnfQ01cqIJ4X2IYKFFHZ5mKvrQETcFXxsRObZulDaKmy//R7TPtsBg==
+  dependencies:
+    domelementtype "^3.0.0"
 
 dompurify@^3.3.3:
   version "3.5.1"
@@ -9731,6 +9813,15 @@ domutils@^3.0.1:
     dom-serializer "^2.0.0"
     domelementtype "^2.3.0"
     domhandler "^5.0.3"
+
+domutils@^4.0.2:
+  version "4.1.2"
+  resolved "https://registry.yarnpkg.com/domutils/-/domutils-4.1.2.tgz#c94960cf772574b1013b6f73054be59046722fe2"
+  integrity sha512-oSgrKh9KaGyxAsJSThQksmgAExC1H+pns6jiR63KYshmOIO96L5mt77RwcjsVT9SyRH/AyjLOVqORK49HQ+XAg==
+  dependencies:
+    dom-serializer "^3.2.0"
+    domelementtype "^3.0.0"
+    domhandler "^6.0.0"
 
 dot-case@^3.0.4:
   version "3.0.4"
@@ -10273,27 +10364,27 @@ ember-disable-prototype-extensions@1.1.3:
   resolved "https://registry.yarnpkg.com/ember-disable-prototype-extensions/-/ember-disable-prototype-extensions-1.1.3.tgz#1969135217654b5e278f9fe2d9d4e49b5720329e"
   integrity sha1-GWkTUhdlS14nj5/i2dTkm1cgMp4=
 
-ember-eslint-parser@^0.14.7:
-  version "0.14.9"
-  resolved "https://registry.yarnpkg.com/ember-eslint-parser/-/ember-eslint-parser-0.14.9.tgz#44157aa0cf0b9afc1c4fcb7d879b147b8c9fce57"
-  integrity sha512-42TiXJU7qK0xYokRhXyBYffId9u5gPokzQm28sCs5lRgj+XeYpdKUnpZuMpGwtPQs0TNGTS9UknBhDtOksqLFA==
+ember-eslint-parser@^0.16.0:
+  version "0.16.1"
+  resolved "https://registry.yarnpkg.com/ember-eslint-parser/-/ember-eslint-parser-0.16.1.tgz#21cb8fb952b8a973ec4b9d546bf5989ae582d078"
+  integrity sha512-1FSGhbknZwYG3nz3HK30lim4xVxM0B42ps5dOtrFrzz9cbdMtR5K+ftlOsfFjRLU7gL66zCJVVnsF1VuVlBSZg==
   dependencies:
-    "@glimmer/syntax" "^0.95.0"
+    "@glimmer/syntax" ">= 0.95.0"
     "@typescript-eslint/tsconfig-utils" "^8.57.1"
     content-tag "^4.1.1"
-    ember-estree "^0.6.10"
+    ember-estree "^0.9.0"
     eslint-scope "^9.1.2"
     html-tags "^5.1.0"
     mathml-tag-names "^4.0.0"
     svg-tags "^1.0.0"
 
-ember-estree@^0.6.10:
-  version "0.6.10"
-  resolved "https://registry.yarnpkg.com/ember-estree/-/ember-estree-0.6.10.tgz#99d39b9bea98ffc0d451e0a2ec4825a810c67825"
-  integrity sha512-5nItZGzvxHgoCdASQbn9qBzF4sdjSggUeZpXdihAanmYWm6XkObT/TlUvakYtoKret1/8gm0jNLwNPqZYwHtCw==
+ember-estree@^0.9.0:
+  version "0.9.0"
+  resolved "https://registry.yarnpkg.com/ember-estree/-/ember-estree-0.9.0.tgz#1afb37770ee88858680dcc914fa4be0a516ddba0"
+  integrity sha512-CExL0d6FbbffZaQkD0+zA5PaIgle3fbpzapuLVQ+QZfI2KLalnhuof0e85Zvfy/fh8+q9liw7dqUhQX4gibMBA==
   dependencies:
     "@glimmer/env" "^0.1.7"
-    "@glimmer/syntax" "^0.95.0"
+    "@glimmer/syntax" ">= 0.95.0"
     content-tag "^4.2.0"
     oxc-parser "^0.130.0"
 
@@ -10317,10 +10408,10 @@ ember-maybe-import-regenerator@1.0.0:
     ember-cli-babel "^7.26.6"
     regenerator-runtime "^0.13.2"
 
-ember-qunit@9.2.0:
-  version "9.2.0"
-  resolved "https://registry.yarnpkg.com/ember-qunit/-/ember-qunit-9.2.0.tgz#738a3c84e9a0b29729770d6ef84bac783ece712e"
-  integrity sha512-y/v9D7/wfH9fWh6p6NPNZ4KMJ97ZdowoASNmLvLrrzDYSVHJDbbbOfFMKLfdvHF942PHMlf6NulKVezO4yNfmw==
+ember-qunit@9.3.0:
+  version "9.3.0"
+  resolved "https://registry.yarnpkg.com/ember-qunit/-/ember-qunit-9.3.0.tgz#404f49297f7bbde3c3025483fdce7efa61ae260a"
+  integrity sha512-ADUjhlGR9suiGD9Hsdwjx06EQQCHWLqz5aFsOn0J4iDvADFBV7wVm4Ppx2DUXzEVq7kVG1C16dnnJZmyXHtLgA==
   dependencies:
     "@embroider/addon-shim" "^1.10.2"
     qunit-theme-ember "^1.0.0"
@@ -10351,10 +10442,10 @@ ember-source-channel-url@3.0.0, ember-source-channel-url@^3.0.0:
   dependencies:
     node-fetch "^2.6.0"
 
-ember-source@7.3.1:
-  version "7.3.1"
-  resolved "https://registry.yarnpkg.com/ember-source/-/ember-source-7.3.1.tgz#9b7874fc5418dd0248a9c3e0355b06907ce10f75"
-  integrity sha512-SUW2wZdQmhDsabN253DxgYvZyZFWzcVD/Db6pjVRbm4uipz9G4GrpXyjCGzSlujXuYNDohdGe16NUEHbTTaUKQ==
+ember-source@7.4.2:
+  version "7.4.2"
+  resolved "https://registry.yarnpkg.com/ember-source/-/ember-source-7.4.2.tgz#6d1697a6ebd28069aa2e5df66b173ec943a784cf"
+  integrity sha512-kYRAtXro5XDFzqKAXFHEYtzi2cBDzpqb4pD5asLfwhk19gXfxokEER+x6Lob0JACtmNYpP9vKR2f9yLi6dbc8g==
   dependencies:
     "@babel/core" "^7.24.4"
     "@embroider/addon-shim" "^1.10.2"
@@ -10555,15 +10646,15 @@ entities@^4.2.0, entities@^4.5.0:
   resolved "https://registry.yarnpkg.com/entities/-/entities-4.5.0.tgz#5d268ea5e7113ec74c4d033b79ea5a35a488fb48"
   integrity sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw==
 
-entities@^4.4.0:
-  version "4.4.0"
-  resolved "https://registry.yarnpkg.com/entities/-/entities-4.4.0.tgz#97bdaba170339446495e653cfd2db78962900174"
-  integrity sha512-oYp7156SP8LkeGD0GF85ad1X9Ai79WtRsZ2gxJqtBuzH+98YUV6jkHEKlZkMbcrjJjIVJNIDP/3WL9wQkoPbWA==
-
 entities@^8.0.0:
   version "8.0.0"
   resolved "https://registry.yarnpkg.com/entities/-/entities-8.0.0.tgz#c1df5fe3602429747fa233d0dd26f142f0ce4743"
   integrity sha512-zwfzJecQ/Uej6tusMqwAqU/6KL2XaB2VZ2Jg54Je6ahNBGNH6Ek6g3jjNCF0fG9EWQKGZNddNjU5F1ZQn/sBnA==
+
+entities@^9.0.0:
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/entities/-/entities-9.0.0.tgz#c45df3cdbc5ce805474759f4ec4ea7907d9d5477"
+  integrity sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==
 
 env-paths@^2.2.0:
   version "2.2.0"
@@ -10758,17 +10849,17 @@ eslint-compat-utils@^0.5.1:
   dependencies:
     semver "^7.5.4"
 
-eslint-plugin-ember@13.6.1:
-  version "13.6.1"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-ember/-/eslint-plugin-ember-13.6.1.tgz#c8d2c2db4d9c11989e1d6fb3f55720a17b2be75e"
-  integrity sha512-TgS69WbBbaTP6kcnsZO2dlhlPsgWCGyEOu3nGY1PrreX6tKhevb2x6fDSKSeUQ38QH+q24ZwHLfcYNeao6hPwQ==
+eslint-plugin-ember@13.11.11:
+  version "13.11.11"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-ember/-/eslint-plugin-ember-13.11.11.tgz#b8c4ae9016c655f2b0528c9a32bb84a3bd3d4bc3"
+  integrity sha512-Xu1EUslEJ8+pDleakecvq+zxQ56gzjQzQrSSYXeOleP72VcmCvoUhEv44mDFLJVIeJj1qpUghytwNs6yUnaDZg==
   dependencies:
     "@ember-data/rfc395-data" "^0.0.4"
     aria-query "^5.3.2"
     axobject-query "^4.1.0"
     css-tree "^3.0.1"
     editorconfig "^3.0.2"
-    ember-eslint-parser "^0.14.7"
+    ember-eslint-parser "^0.16.0"
     ember-rfc176-data "^0.3.18"
     eslint-utils "^3.0.0"
     estraverse "^5.3.0"
@@ -12558,15 +12649,15 @@ htmlparser2@3.8.x:
     entities "1.0"
     readable-stream "1.1"
 
-htmlparser2@^8.0.0:
-  version "8.0.2"
-  resolved "https://registry.yarnpkg.com/htmlparser2/-/htmlparser2-8.0.2.tgz#f002151705b383e62433b5cf466f5b716edaec21"
-  integrity sha512-GYdjWKDkbRLkZ5geuHs5NY1puJ+PXwP7+fHPRz06Eirsb9ugf6d8kkXav6ADhcODhFFPMIXyxkxSuMf3D6NCFA==
+htmlparser2@^12.0.0:
+  version "12.0.0"
+  resolved "https://registry.yarnpkg.com/htmlparser2/-/htmlparser2-12.0.0.tgz#6a679d0f57c525990f9cbad8a585b320ecc6d198"
+  integrity sha512-Tz7u1i95/g2x2jz81+x0FBVhBhY5aRTvD3tXXdFaljuNdzDLJ8UGNRrTcj2cgQvAg3iW/h77Fz15nLW0L0CrZw==
   dependencies:
-    domelementtype "^2.3.0"
-    domhandler "^5.0.3"
-    domutils "^3.0.1"
-    entities "^4.4.0"
+    domelementtype "^3.0.0"
+    domhandler "^6.0.0"
+    domutils "^4.0.2"
+    entities "^8.0.0"
 
 http-cache-semantics@^4.0.0, http-cache-semantics@^4.1.1:
   version "4.1.1"
@@ -13097,10 +13188,10 @@ is-plain-object@^2.0.3, is-plain-object@^2.0.4:
   dependencies:
     isobject "^3.0.1"
 
-is-plain-object@^5.0.0:
-  version "5.0.0"
-  resolved "https://registry.yarnpkg.com/is-plain-object/-/is-plain-object-5.0.0.tgz#4427f50ab3429e9025ea7d52e9043a9ef4159344"
-  integrity sha512-VRSzKkbMm5jMDoKLbltAkFQ5Qr7VDiTFGXxYFXXowVj387GeGNOCsOH6Msy00SGZ3Fp84b1Naa1psqgcCIEP5Q==
+is-plain-object@^5.1.0:
+  version "5.1.0"
+  resolved "https://registry.yarnpkg.com/is-plain-object/-/is-plain-object-5.1.0.tgz#22ed7b5e856bb57966348e5b9468dada42be87f4"
+  integrity sha512-bUi/yjmtKYcRVUtWRGr0UA6xEFh2I6zWUwMrUXB3s7bmYCaZ8a+0ZsTRkrawh/mzlSD1Y0Ph8bp/U+TvBpWDNw==
 
 is-promise@^2.1.0:
   version "2.1.0"
@@ -13735,6 +13826,13 @@ language-tags@^1.0.9:
   dependencies:
     language-subtag-registry "^0.3.20"
 
+launder@^1.7.2:
+  version "1.7.3"
+  resolved "https://registry.yarnpkg.com/launder/-/launder-1.7.3.tgz#191f167b6cd684f6ff37dc9df430cd9f59476025"
+  integrity sha512-kE4KCI7mOKfeDxgKVX6UqQPvl23sh2cUNiLi6L/9pmUvYn7TzyjahFfzcVWKhasGk/qU93fXmUZCU0Bg3kYYWw==
+  dependencies:
+    dayjs "^1.11.23"
+
 layout-base@^1.0.0:
   version "1.0.2"
   resolved "https://registry.yarnpkg.com/layout-base/-/layout-base-1.0.2.tgz#1291e296883c322a9dd4c5dd82063721b53e26e2"
@@ -14197,11 +14295,6 @@ lodash.defaultsdeep@^4.6.0, lodash.defaultsdeep@^4.6.1:
   resolved "https://registry.yarnpkg.com/lodash.defaultsdeep/-/lodash.defaultsdeep-4.6.1.tgz#512e9bd721d272d94e3d3a63653fa17516741ca6"
   integrity sha512-3j8wdDzYuWO3lM3Reg03MuQR957t287Rpcxp1njpEa8oDrikb+FwGdW3n+FELh/A6qib6yPit0j/pv9G/yeAqA==
 
-lodash.escape@^4.0.1:
-  version "4.0.1"
-  resolved "https://registry.yarnpkg.com/lodash.escape/-/lodash.escape-4.0.1.tgz#c9044690c21e04294beaa517712fded1fa88de98"
-  integrity sha1-yQRGkMIeBClL6qUXcS/e0fqI3pg=
-
 lodash.flattendeep@^4.4.0:
   version "4.4.0"
   resolved "https://registry.yarnpkg.com/lodash.flattendeep/-/lodash.flattendeep-4.4.0.tgz#fb030917f86a3134e5bc9bec0d69e0013ddfedb2"
@@ -14231,11 +14324,6 @@ lodash.merge@^4.6.0, lodash.merge@^4.6.2:
   version "4.6.2"
   resolved "https://registry.yarnpkg.com/lodash.merge/-/lodash.merge-4.6.2.tgz#558aa53b43b661e1925a0afdfa36a9a1085fe57a"
   integrity sha512-0KpjqXRVvrYyCsX1swR/XTK0va6VQkQM6MNo7PqW77ByjAhoARA8EfrP1N4+KlKj8YS0ZUCtRT/YUuhyYDujIQ==
-
-lodash.mergewith@^4.6.1:
-  version "4.6.2"
-  resolved "https://registry.yarnpkg.com/lodash.mergewith/-/lodash.mergewith-4.6.2.tgz#617121f89ac55f59047c7aec1ccd6654c6590f55"
-  integrity sha512-GK3g5RPZWTRSeLSpgP8Xhra+pnjBC56q9FZYe1d5RN3TJ35dbkGy3YqBSMbyCrlbi+CM9Z3Jk5yTL7RCsqboyQ==
 
 lodash.omit@^4.1.0:
   version "4.18.0"
@@ -14560,11 +14648,6 @@ marked-gfm-heading-id@^4.1.4:
   integrity sha512-CspnvVfHSkb/znqdPS4jUR8HtCjq3M/DnrsJCrfLBLvdrgbemmoINKpeWKQYkBiXAoBGejw0cV7xzqrPdup3WA==
   dependencies:
     github-slugger "^2.0.0"
-
-marked-mangle@^1.1.13:
-  version "1.1.13"
-  resolved "https://registry.yarnpkg.com/marked-mangle/-/marked-mangle-1.1.13.tgz#2b1194c1ac8c5e2226d6ef3216eb00e9494bd8c0"
-  integrity sha512-phz1W/nYMr1T08Q7wqH2aj+PPiK85E69WQGfId+prvryfgjY/Idibx4YUvKaYMDV9rK1qo+/yC+Quu/3gdaBeA==
 
 marked@^16.3.0:
   version "16.4.2"
@@ -14935,7 +15018,7 @@ minimist-options@4.1.0:
     is-plain-obj "^1.1.0"
     kind-of "^6.0.3"
 
-minimist@1.2.8, minimist@^1.1.1, minimist@^1.2.0, minimist@^1.2.5, minimist@^1.2.6, minimist@~1.2.0:
+minimist@1.2.8, minimist@^1.1.1, minimist@^1.2.0, minimist@^1.2.5, minimist@^1.2.6:
   version "1.2.8"
   resolved "https://registry.yarnpkg.com/minimist/-/minimist-1.2.8.tgz#c1a464e7693302e082a075cee0c057741ac4772c"
   integrity sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==
@@ -15171,10 +15254,10 @@ nanoid@^3.1.23:
   resolved "https://registry.yarnpkg.com/nanoid/-/nanoid-3.1.23.tgz#f744086ce7c2bc47ee0a8472574d5c78e4183a81"
   integrity sha512-FiB0kzdP0FFVGDKlRLEQ1BgDzU87dy5NnzjeW9YZNt+/c3+q82EQDUwniSAUxp/F0gFNI1ZhKU1FqYsMuqZVnw==
 
-nanoid@^3.1.30:
-  version "3.1.30"
-  resolved "https://registry.yarnpkg.com/nanoid/-/nanoid-3.1.30.tgz#63f93cc548d2a113dc5dfbc63bfa09e2b9b64362"
-  integrity sha512-zJpuPDwOv8D2zq2WRoMe1HsfZthVewpel9CAvTfc/2mBD1uUT/agc5f7GHGWXlYkFvi1mVxe4IjvP2HNrop7nQ==
+nanoid@^3.3.20:
+  version "3.3.20"
+  resolved "https://registry.yarnpkg.com/nanoid/-/nanoid-3.3.20.tgz#dfd4444d85aa10111ef66ba85ed72e08ba0855d8"
+  integrity sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==
 
 nanoid@^3.3.7:
   version "3.3.7"
@@ -16606,14 +16689,14 @@ postcss@^8.2.10:
     nanoid "^3.1.23"
     source-map "^0.6.1"
 
-postcss@^8.3.11:
-  version "8.4.4"
-  resolved "https://registry.yarnpkg.com/postcss/-/postcss-8.4.4.tgz#d53d4ec6a75fd62557a66bb41978bf47ff0c2869"
-  integrity sha512-joU6fBsN6EIer28Lj6GDFoC/5yOZzLCfn0zHAn/MYXI7aPt4m4hK5KC5ovEZXy+lnCjmYIbQWngvju2ddyEr8Q==
+postcss@^8.5.27:
+  version "8.5.35"
+  resolved "https://registry.yarnpkg.com/postcss/-/postcss-8.5.35.tgz#ca6d3988e25df51374f02e983615dcf48f3f3e4c"
+  integrity sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==
   dependencies:
-    nanoid "^3.1.30"
-    picocolors "^1.0.0"
-    source-map-js "^1.0.1"
+    nanoid "^3.3.20"
+    picocolors "^1.1.1"
+    source-map-js "^1.3.0"
 
 prelude-ls@~1.1.2:
   version "1.1.2"
@@ -17690,17 +17773,17 @@ sane@^5.0.1:
     minimist "^1.1.1"
     walker "~1.0.5"
 
-sanitize-html@~2.12.1:
-  version "2.12.1"
-  resolved "https://registry.yarnpkg.com/sanitize-html/-/sanitize-html-2.12.1.tgz#280a0f5c37305222921f6f9d605be1f6558914c7"
-  integrity sha512-Plh+JAn0UVDpBRP/xEjsk+xDCoOvMBwQUf/K+/cBAVuTbtX8bj2VB7S1sL1dssVpykqp0/KPSesHrqXtokVBpA==
+sanitize-html@~2.18.1:
+  version "2.18.2"
+  resolved "https://registry.yarnpkg.com/sanitize-html/-/sanitize-html-2.18.2.tgz#39f76f24f4f8cae11bfb4248639bb26579e16ace"
+  integrity sha512-LTQVNHBeKB5qIae9x2J2Fw68ORnES++8vzYaG7DFT8P4GVCJFeHffHnRUzf5Mrxfx+4GweIvMRqkBPHHodaVNg==
   dependencies:
-    deepmerge "^4.2.2"
     escape-string-regexp "^4.0.0"
-    htmlparser2 "^8.0.0"
-    is-plain-object "^5.0.0"
+    htmlparser2 "^12.0.0"
+    is-plain-object "^5.1.0"
+    launder "^1.7.2"
     parse-srcset "^1.0.2"
-    postcss "^8.3.11"
+    postcss "^8.5.27"
 
 sax@^1.5.0:
   version "1.5.0"
@@ -17997,6 +18080,11 @@ simple-html-tokenizer@^0.5.11, simple-html-tokenizer@^0.5.9:
   resolved "https://registry.yarnpkg.com/simple-html-tokenizer/-/simple-html-tokenizer-0.5.11.tgz#4c5186083c164ba22a7b477b7687ac056ad6b1d9"
   integrity sha512-C2WEK/Z3HoSFbYq8tI7ni3eOo/NneSPRoPpcM7WdLjFOArFuyXEjAoCdOC3DgMfRyziZQ1hCNR4mrNdWEvD0og==
 
+simple-html-tokenizer@^1.0.0:
+  version "1.0.1"
+  resolved "https://registry.yarnpkg.com/simple-html-tokenizer/-/simple-html-tokenizer-1.0.1.tgz#306c39b8ae674392153f83023e590d390299711a"
+  integrity sha512-cqZBK+fihTxHqnmJqNwu8yA/0ZHywi98QpfPgNJco/1TGpTdjWHUGLgGofKO9rYIdUjbrSH7pGxpmX5N4PjMbw==
+
 simple-sha1@^2.1.0:
   version "2.1.2"
   resolved "https://registry.yarnpkg.com/simple-sha1/-/simple-sha1-2.1.2.tgz#de40cbd5aae278fde8e3bb3250a35d74c67326b1"
@@ -18140,6 +18228,11 @@ source-map-js@^1.0.1:
   version "1.0.1"
   resolved "https://registry.yarnpkg.com/source-map-js/-/source-map-js-1.0.1.tgz#a1741c131e3c77d048252adfa24e23b908670caf"
   integrity sha512-4+TN2b3tqOCd/kaGRJ/sTYA0tR0mdXx26ipdolxcwtJVqEnqNYvlCAt1q3ypy4QMlYus+Zh34RNtYLoq2oQ4IA==
+
+source-map-js@^1.3.0:
+  version "1.3.0"
+  resolved "https://registry.yarnpkg.com/source-map-js/-/source-map-js-1.3.0.tgz#4456112bd033ae3ed9feaa584bec4f08a409b727"
+  integrity sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==
 
 source-map-support@^0.5.16, source-map-support@~0.5.12, source-map-support@~0.5.20:
   version "0.5.21"
@@ -19214,11 +19307,6 @@ type-fest@^0.8.0, type-fest@^0.8.1:
   version "0.8.1"
   resolved "https://registry.yarnpkg.com/type-fest/-/type-fest-0.8.1.tgz#09e249ebde851d3b1e48d27c105444667f17b83d"
   integrity sha512-4dbzIzqvjtgiM5rw1k5rEHtBANKmdudhGyBEajN01fEyhaAIhsoKNy6y7+IN93IfpFtwY9iqi7kD+xwKhQsNJA==
-
-type-fest@^4.35.0:
-  version "4.41.0"
-  resolved "https://registry.yarnpkg.com/type-fest/-/type-fest-4.41.0.tgz#6ae1c8e5731273c2bf1f58ad39cbae2c91a46c58"
-  integrity sha512-TeTSQ6H5YHvpqVwBRcnLDCBnDOHWYu7IvGbHT6N8AOymcr9PJGjc1GTtiWZTYg0NCgYwvnYWEkVChQAr9bjfwA==
 
 type-fest@^5.0.0:
   version "5.7.0"
