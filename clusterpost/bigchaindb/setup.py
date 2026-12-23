@@ -48,7 +48,7 @@ dev_require = [
 ]
 
 docs_require = [
-    'Sphinx~=9.1.0',
+    'Sphinx~=9.2.0',
     'recommonmark>=0.4.0',
     'sphinx-rtd-theme>=0.1.9',
     'sphinxcontrib-httpdomain>=1.5.0',
@@ -62,7 +62,7 @@ tests_require = [
     'pep8',
     'flake8',
     'flake8-quotes==3.4.0',
-    'hypothesis~=6.155.1',
+    'hypothesis~=6.170.5',
     'hypothesis-regex',
     # Removed pylint because its GPL license isn't Apache2-compatible
     'pytest>=3.0.0',
