@@ -1,4 +1,4 @@
-FROM python:3.15.2
+FROM python:3.15.3
 
 RUN mkdir -p /src
 RUN pip install --upgrade \
