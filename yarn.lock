@@ -9999,10 +9999,10 @@ elliptic@^6.5.7:
     minimalistic-assert "^1.0.1"
     minimalistic-crypto-utils "^1.0.1"
 
-ember-auto-import@2.13.1:
-  version "2.13.1"
-  resolved "https://registry.yarnpkg.com/ember-auto-import/-/ember-auto-import-2.13.1.tgz#d939af31eb711c75c94b74a33ac2c8e5c57c2686"
-  integrity sha512-MjxJK2nfCJmmQI/rju2TrycmAa1AxmTarfvygbcrrgW0s4WeZHtbGXCO2z1lW9wfrShqeTo/o+3Mgk+9xcDTWg==
+ember-auto-import@2.13.2:
+  version "2.13.2"
+  resolved "https://registry.yarnpkg.com/ember-auto-import/-/ember-auto-import-2.13.2.tgz#93622980c848c19b0d2c599ab153afec03350b1e"
+  integrity sha512-hRznj3NrYGYtACOrgKqzoRwm57JrJ1yTI7bcRV5T0YJKfVy6ugROe8U9eDIBdIeryV2qU+L7ggKrgpU9yIW8iw==
   dependencies:
     "@babel/core" "^7.16.7"
     "@babel/plugin-proposal-class-properties" "^7.16.7"
@@ -10839,10 +10839,10 @@ eslint-compat-utils@^0.5.1:
   dependencies:
     semver "^7.5.4"
 
-eslint-plugin-ember@13.11.11:
-  version "13.11.11"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-ember/-/eslint-plugin-ember-13.11.11.tgz#b8c4ae9016c655f2b0528c9a32bb84a3bd3d4bc3"
-  integrity sha512-Xu1EUslEJ8+pDleakecvq+zxQ56gzjQzQrSSYXeOleP72VcmCvoUhEv44mDFLJVIeJj1qpUghytwNs6yUnaDZg==
+eslint-plugin-ember@13.11.13:
+  version "13.11.13"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-ember/-/eslint-plugin-ember-13.11.13.tgz#17f017611c6a822bba9c6255acd6da87418b206f"
+  integrity sha512-JuRyWTo8arW+Q8JQusSsG3C0BSNfJeAzYNycaQVcYW3yvA/oxZgZsqhz+3EBc88UgEoD/wmzsM3aGmnWOo47/A==
   dependencies:
     "@ember-data/rfc395-data" "^0.0.4"
     aria-query "^5.3.2"
@@ -12381,11 +12381,11 @@ hachure-fill@^0.5.2:
   integrity sha512-3GKBOn+m2LX9iq+JC1064cSFprJY4jL1jCXTcpnfER5HYE2l/4EfWSGzkPa/ZDBmYI0ZOEj5VHV/eKnPGkHuOg==
 
 handlebars@^4.0.4, handlebars@^4.3.1, handlebars@^4.7.4, handlebars@^4.7.7, handlebars@^4.7.8:
-  version "4.7.9"
-  resolved "https://registry.yarnpkg.com/handlebars/-/handlebars-4.7.9.tgz#6f139082ab58dc4e5a0e51efe7db5ae890d56a0f"
-  integrity sha512-4E71E0rpOaQuJR2A3xDZ+GM1HyWYv1clR58tC8emQNeQe3RH7MAzSbat+V0wG78LQBo6m6bzSG/L4pBuCsgnUQ==
+  version "4.7.10"
+  resolved "https://registry.yarnpkg.com/handlebars/-/handlebars-4.7.10.tgz#12419ea1b41391b3ffcf003f2164dcbce090c417"
+  integrity sha512-P5VJMVM7qgBn6vjXMw8WG9uVI+ncf2pi72j4de4yz5ZULLj2RGqLYaKOYGsgyrViQ0tePOVlN1tDCCXXtFqXKg==
   dependencies:
-    minimist "^1.2.5"
+    minimist "^1.2.8"
     neo-async "^2.6.2"
     source-map "^0.6.1"
     wordwrap "^1.0.0"
@@ -15008,7 +15008,7 @@ minimist-options@4.1.0:
     is-plain-obj "^1.1.0"
     kind-of "^6.0.3"
 
-minimist@1.2.8, minimist@^1.1.1, minimist@^1.2.0, minimist@^1.2.5, minimist@^1.2.6:
+minimist@1.2.8, minimist@^1.1.1, minimist@^1.2.0, minimist@^1.2.5, minimist@^1.2.6, minimist@^1.2.8:
   version "1.2.8"
   resolved "https://registry.yarnpkg.com/minimist/-/minimist-1.2.8.tgz#c1a464e7693302e082a075cee0c057741ac4772c"
   integrity sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==
