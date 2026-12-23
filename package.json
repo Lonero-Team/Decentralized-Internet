@@ -38,6 +38,7 @@
   },
   "bundleDependencies": false,
   "dependencies": {
+    "pm2": "7.0.2",
     "pm2": "7.1.4",
     "async": "3.2.6",
     "coins": "^4.5.0",
