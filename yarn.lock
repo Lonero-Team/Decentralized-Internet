@@ -10250,10 +10250,10 @@ ember-qunit@9.3.0:
     "@embroider/addon-shim" "^1.10.2"
     qunit-theme-ember "^1.0.0"
 
-ember-resolver@13.2.0:
-  version "13.2.0"
-  resolved "https://registry.yarnpkg.com/ember-resolver/-/ember-resolver-13.2.0.tgz#6405bcdd9f276800af2bb5c542bdb941ce49456e"
-  integrity sha512-A+BffoSKC0ngiczbgaz/IOY66ovZVRRHHIDDi+d7so5i0By8xuB4nXgZZ6Dv3u/3WwoUyixgUvb0xTUO+MtupA==
+ember-resolver@13.3.0:
+  version "13.3.0"
+  resolved "https://registry.yarnpkg.com/ember-resolver/-/ember-resolver-13.3.0.tgz#5abb3f20ed6f8dd1bc44d3ec03c72b3208e1d822"
+  integrity sha512-UbZJWf81XFmiGJGDpTV3R0mCdcJ88bMoPXdgbRrFK+pdnfAnLAb49XQjYFdmEotYTBjCTL9/2DdUltbqex/88w==
 
 ember-rfc176-data@^0.3.17, ember-rfc176-data@^0.3.18:
   version "0.3.18"
