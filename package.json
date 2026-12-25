@@ -68,7 +68,7 @@
     "hash.js": "1.1.7",
     "loader.js": "4.7.0",
     "qunit-dom": "3.6.0",
-    "ember-try": "4.0.0",
+    "ember-try": "5.0.0",
     "ember-cli": "7.4.0",
     "typescript": "7.1.2",
     "ember-qunit": "9.3.0",
