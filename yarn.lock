@@ -3059,10 +3059,10 @@
     silent-error "^1.1.1"
     walk-sync "^4.0.0"
 
-"@ember-tooling/classic-build-addon-blueprint@7.4.0":
-  version "7.4.0"
-  resolved "https://registry.yarnpkg.com/@ember-tooling/classic-build-addon-blueprint/-/classic-build-addon-blueprint-7.4.0.tgz#e46fc4c255b9d9faed6f1f7ae8ccd1ec87a0ffaf"
-  integrity sha512-dEIz+/OIQeFCyOFS9knfY2izkfMuo+Gnw9YQ14jKHqX1phC05yWxvh/EJhNX9YaEnGPY7nuVjfpCg+Ykv9MBVg==
+"@ember-tooling/classic-build-addon-blueprint@7.5.0":
+  version "7.5.0"
+  resolved "https://registry.yarnpkg.com/@ember-tooling/classic-build-addon-blueprint/-/classic-build-addon-blueprint-7.5.0.tgz#56b177b1f49a6ae513cba669669a13af4be4de72"
+  integrity sha512-cEvs6YKdd1kxhECYiR7SOJprE0ZibAhy/AN/yvNJlZZBDfCpwTGDzxv3a2VQulwx3uUn8UCqvIvP0AaO0tPCnw==
   dependencies:
     "@ember-tooling/blueprint-model" "^0.7.1"
     chalk "^5.6.2"
@@ -3074,19 +3074,19 @@
     sort-package-json "^2.15.1"
     walk-sync "^3.0.0"
 
-"@ember-tooling/classic-build-app-blueprint@7.4.0":
-  version "7.4.0"
-  resolved "https://registry.yarnpkg.com/@ember-tooling/classic-build-app-blueprint/-/classic-build-app-blueprint-7.4.0.tgz#dea300e520520046321f49e962e03ad12a924cbe"
-  integrity sha512-qe+dlF4gJE0Dk/MS4aEUjauAG7hT7+qev6lPES4V+0tUFFKn0+GGWAN4Lx/QtNJ8HhFBjz/juSxVvVJnH07QSA==
+"@ember-tooling/classic-build-app-blueprint@7.5.0":
+  version "7.5.0"
+  resolved "https://registry.yarnpkg.com/@ember-tooling/classic-build-app-blueprint/-/classic-build-app-blueprint-7.5.0.tgz#9ab4c21386375d3e5a91e441796895aca91cf317"
+  integrity sha512-0Z4UQitHiWN/oD5jEMzDINyZzH8dcZuKwE4WZfABzIwdiq0qppULYDuhayLsztRukzXlWH7Ut44nBAfwRrj2cg==
   dependencies:
     "@ember-tooling/blueprint-model" "^0.7.1"
     chalk "^5.6.2"
     ember-cli-string-utils "^1.1.0"
 
-"@ember/app-blueprint@~7.4.0":
-  version "7.4.1"
-  resolved "https://registry.yarnpkg.com/@ember/app-blueprint/-/app-blueprint-7.4.1.tgz#0428736332f7942e083229475363a27803003abc"
-  integrity sha512-wwEdPUuCb9j1CsfWynWG7RGMxOfaCbC8KVjJyvcDY+EeDC2JcSFtE5ftJlSInv8fv4M0SjZYacGG7oJK3cLXYw==
+"@ember/app-blueprint@~7.5.0":
+  version "7.5.1"
+  resolved "https://registry.yarnpkg.com/@ember/app-blueprint/-/app-blueprint-7.5.1.tgz#4bfdbc623c2cfb274d48d311b7a0cc35125d2b9a"
+  integrity sha512-CkkTdaJUYROBlL+fw+RTcxGVSigGWVziMU13iL/lTa5cO4yFe2CfY3mc0WwzP6CFMnKvy4ZqvSgmwh/mp+FF3Q==
   dependencies:
     ejs "^3.1.10"
     ember-cli-string-utils "^1.1.0"
@@ -8229,7 +8229,7 @@ chrome-net@^3.3.2:
   dependencies:
     inherits "^2.0.1"
 
-ci-info@4.4.0, ci-info@^4.0.0, ci-info@^4.4.0:
+ci-info@4.4.0:
   version "4.4.0"
   resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-4.4.0.tgz#7d54eff9f54b45b62401c26032696eb59c8bd18c"
   integrity sha512-77PSwercCZU2Fc4sX94eF8k8Pxte6JAwL4/ICZLFjJLqegs7kCuAsqqj/70NQF6TvDpgFjkubQB2FW2ZZddvQg==
@@ -8238,6 +8238,11 @@ ci-info@^2.0.0:
   version "2.0.0"
   resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-2.0.0.tgz#67a9e964be31a51e15e5010d58e6f12834002f46"
   integrity sha512-5tK7EtrZ0N+OLFMthtqOj4fI2Jeb88C4CAZPu25LDVUgXJ0A3Js4PMGqrn0JU1W0Mh1/Z8wZzYPxqUrXeBboCQ==
+
+ci-info@^4.0.0, ci-info@^4.5.0:
+  version "4.5.0"
+  resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-4.5.0.tgz#1137cc57dff66ddebae6e697f96938182f19247f"
+  integrity sha512-d1uM8k5UZEyPza1n/MG3ko8nKupKN0KJpFsipgPcgaCCvV+IqIfJ+NzTjetlLM+UcXZx3+cLrNr76+eAO7G1Mw==
 
 cipher-base@^1.0.0, cipher-base@^1.0.1, cipher-base@^1.0.3:
   version "1.0.6"
@@ -8631,7 +8636,7 @@ content-disposition@^2.0.1:
   resolved "https://registry.yarnpkg.com/content-disposition/-/content-disposition-2.0.1.tgz#88a75c7a52ef9c407c96035fe83a66939c2a4dc9"
   integrity sha512-e+H0ZXHSWYrENhQzw1LPuP4oF5MzVKmDU6d3hxlvaPEYLLg62MxtQNPRx4SYSuYJSBUgnQIG4HIN2tEtNv7Dog==
 
-content-tag@^4.0.0, content-tag@^4.1.1, content-tag@^4.2.0, content-tag@^4.2.1:
+content-tag@^4.0.0, content-tag@^4.1.1, content-tag@^4.2.0, content-tag@^4.3.0:
   version "4.3.0"
   resolved "https://registry.yarnpkg.com/content-tag/-/content-tag-4.3.0.tgz#2116681dcb0caf25c639dce8f8b1b16bdf260dc3"
   integrity sha512-SJEtsq8d2OyV/uzv0L48yEbsAL62HOfHg+t2pq3c86Xess39ujW+Uf/zO0Lec4Ny0wwbcxCLPcs99ZYA/Fv1QQ==
@@ -10102,16 +10107,16 @@ ember-cli-version-checker@^5.0.1, ember-cli-version-checker@^5.1.2:
     semver "^7.3.4"
     silent-error "^1.1.1"
 
-ember-cli@7.4.0:
-  version "7.4.0"
-  resolved "https://registry.yarnpkg.com/ember-cli/-/ember-cli-7.4.0.tgz#9a11954134cdeb1f4defc2eb2bf7107812312214"
-  integrity sha512-jTZtUvft2zytEosy0mb0hOead7W4UZ6TcWuHR0hrvI/XHG847qcqKPFGzpUZ+PH712wjTkE1l6T7v6w6UR8GQQ==
+ember-cli@7.5.0:
+  version "7.5.0"
+  resolved "https://registry.yarnpkg.com/ember-cli/-/ember-cli-7.5.0.tgz#9780342ae8147f56a4c530a7dede677407736fbb"
+  integrity sha512-YqF30YpCT4ke6Ad1TDY4wWookKaIIOYlkF8Ic74/0RKZYJT+yQR5oMCoX85Mos0XAC4NLyiYOZYX92CEFSkezQ==
   dependencies:
     "@ember-tooling/blueprint-blueprint" "^0.3.0"
     "@ember-tooling/blueprint-model" "^0.7.1"
-    "@ember-tooling/classic-build-addon-blueprint" "7.4.0"
-    "@ember-tooling/classic-build-app-blueprint" "7.4.0"
-    "@ember/app-blueprint" "~7.4.0"
+    "@ember-tooling/classic-build-addon-blueprint" "7.5.0"
+    "@ember-tooling/classic-build-app-blueprint" "7.5.0"
+    "@ember/app-blueprint" "~7.5.0"
     "@pnpm/find-workspace-dir" "^1000.1.5"
     babel-remove-types "^2.0.0"
     broccoli "^4.0.0"
@@ -10129,12 +10134,12 @@ ember-cli@7.4.0:
     calculate-cache-key-for-tree "^2.0.0"
     capture-exit "^2.0.0"
     chalk "^5.6.2"
-    ci-info "^4.4.0"
+    ci-info "^4.5.0"
     clean-base-url "^1.0.0"
     compression "^1.8.2"
     configstore "^8.0.0"
     console-ui "^3.1.2"
-    content-tag "^4.2.1"
+    content-tag "^4.3.0"
     core-object "^3.1.5"
     dag-map "^2.0.2"
     diff "^8.0.4"
@@ -10146,7 +10151,7 @@ ember-cli@7.4.0:
     execa "^9.6.1"
     exit "^0.1.2"
     express "^5.3.0"
-    filesize "^11.0.30"
+    filesize "^11.0.35"
     find-up "^8.0.0"
     find-yarn-workspace-root "^2.0.0"
     fs-extra "^11.4.1"
@@ -11238,10 +11243,10 @@ filelist@^1.0.1:
   dependencies:
     minimatch "^5.0.1"
 
-filesize@^11.0.30:
-  version "11.0.35"
-  resolved "https://registry.yarnpkg.com/filesize/-/filesize-11.0.35.tgz#68fb9e1a6e143d1eec20fa116118b14a6ee2333a"
-  integrity sha512-nYIrQN/m4a0VYYoUeENvFf8mCDaB9PNbKETinw4DRdBcX5yB2nY3YtFz9iMfg/YDQWyYPOn/THVtsqLN/IH0Ag==
+filesize@^11.0.35:
+  version "11.0.40"
+  resolved "https://registry.yarnpkg.com/filesize/-/filesize-11.0.40.tgz#422a90eb8a5eb2b66dfc89474f41347275bdb293"
+  integrity sha512-3HLUCv/4+4dyqRWhL96lIVFN8sv5oONAz0RpCiRxQnc4TAtSe/gPaASuTmOwP7KIut7v26frdo2rqip7lD0tfQ==
 
 fill-range@^7.0.1:
   version "7.0.1"
