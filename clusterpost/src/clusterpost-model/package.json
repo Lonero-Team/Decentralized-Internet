@@ -11,7 +11,7 @@
     "clusterpost"
   ],
   "dependencies": {
-    "joi": "^17.0.0"
+    "joi": "^18.0.0"
   },
   "devDependencies": {},
   "author": "juanprietob@gmail.com",
